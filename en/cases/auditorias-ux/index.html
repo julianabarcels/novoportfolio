@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UX and accessibility audits · Juliana Barcelos</title>
+  <meta name="description" content="Case study: UX and accessibility audits at Apollo Growth.">
+  <link rel="alternate" hreflang="pt-BR" href="/cases/auditorias-ux/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c4)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="../../" aria-label="Juliana Barcelos, home">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main">
+      <a href="../../#work" style="--accent:var(--c2)">work</a>
+      <a href="../../#about" style="--accent:var(--c3)">about</a>
+      <a href="../../#contact" style="--accent:var(--c1)">contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/cases/auditorias-ux/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" href="./" hreflang="en" aria-current="true">EN</a>
+    </div>
+  </header>
+
+  <main class="cs">
+    <a class="cs__back wire" href="../../#work"><span aria-hidden="true">←</span> all work</a>
+    <header class="cs__hero">
+      <p class="cs__eyebrow wire"><span class="case__n">04</span>Apollo Growth · audits</p>
+      <h1 class="cs__title wire">UX and <strong>accessibility audits</strong></h1>
+      <p class="cs__lead wire">At Apollo Growth, I evaluate client websites and products and turn the diagnosis into a prioritized list of fixes the client’s team can actually ship.</p>
+      <dl class="cs__facts wire">
+        <div><dt>My role</dt><dd>UX/UI Designer: audit, recommendations and redesign</dd></div>
+        <div><dt>Timeline</dt><dd>2026 – present</dd></div>
+        <div><dt>Deliverables</dt><dd>Audit reports, prototypes and websites</dd></div>
+        <div><dt>References</dt><dd>WCAG, Nielsen’s heuristics</dd></div>
+      </dl>
+    </header>
+
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">In 30 seconds</h2>
+      <ul>
+        <li><strong>The problem:</strong> clients know something isn’t working on their site, but not what or where to start.</li>
+        <li><strong>What I do:</strong> I assess usability and accessibility, rank each issue by impact and effort, and show how to fix it.</li>
+        <li><strong>What changes:</strong> the client walks away with a short list of what to fix first, not a report nobody reads.</li>
+      </ul>
+    </section>
+
+    <section class="cs__section" aria-labelledby="processo">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="processo">How I work</h2></div>
+      <div class="cs__body wire">
+        <ul class="cs__list">
+          <li><strong>Understand the goal.</strong> What the site needs to do for the business: sell, capture leads, inform.</li>
+          <li><strong>Evaluate.</strong> I walk through the main flows checking usability heuristics and accessibility criteria such as contrast, keyboard navigation, labels and heading hierarchy.</li>
+          <li><strong>Prioritize.</strong> Each finding gets a severity and an effort estimate, so the client tackles what matters most first.</li>
+          <li><strong>Show the solution.</strong> When it makes sense, I deliver the fix designed, not just the problem.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="exemplo">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="exemplo">Example: QuantGenie</h2></div>
+      <div class="cs__body wire">
+        <p>A <a class="cs__link" href="https://www.quantgenie.ai/" target="_blank" rel="noopener">QuantGenie</a> is an automated investment strategy platform and an Apollo Growth client. Below is a quick review of its homepage in the format I deliver: what already works, what to fix and in what order.</p>
+      </div>
+      <ol class="findings wire">
+        <li class="finding">
+          <span class="audit__tag audit__tag--ok">✓</span>
+          <div><h3>A clear value proposition right away</h3>
+          <p>“Your strategy. Your brokerage. On autopilot.” and three short promises (free trial, no code, runs in your broker) answer what it is and why to trust it before any scrolling.</p></div>
+          <span class="finding__ref">keep</span>
+        </li>
+        <li class="finding">
+          <span class="audit__tag audit__tag--ok">✓</span>
+          <div><h3>Proof before the ask</h3>
+          <p>Supported brokers and usage numbers appear right below the fold, before asking for sign-up. For a skeptical investor, that’s the right order.</p></div>
+          <span class="finding__ref">keep</span>
+        </li>
+        <li class="finding">
+          <span class="audit__tag audit__tag--warn">AA</span>
+          <div><h3>Hero video with sound</h3>
+          <p>The “Sound on” button suggests an autoplaying video. <strong>Fix:</strong> make sure it starts muted, can be paused and has captions.</p></div>
+          <span class="finding__ref">WCAG 1.2.2 · 2.2.2</span>
+        </li>
+        <li class="finding">
+          <span class="audit__tag audit__tag--warn">AA</span>
+          <div><h3>Links that only make sense in context</h3>
+          <p>“See our methodology”, “How the tests work” and “Learn about building” don’t say where they go when read on their own, as a screen reader does. <strong>Fix:</strong> link text that names the destination.</p></div>
+          <span class="finding__ref">WCAG 2.4.4</span>
+        </li>
+        <li class="finding">
+          <span class="audit__tag audit__tag--bad">!</span>
+          <div><h3>Same action, different names</h3>
+          <p>“Get Started” goes to login, “Start your free trial” goes to pricing, and the same button appears with different capitalization. <strong>Fix:</strong> one verb per destination, always the same.</p></div>
+          <span class="finding__ref">Heuristic 4 · consistency</span>
+        </li>
+        <li class="finding">
+          <span class="audit__tag audit__tag--bad">!</span>
+          <div><h3>An offer with no deadline</h3>
+          <p>“Limited time: all Open Beta users get unlimited token usage” doesn’t say until when. For people already wary of promises, that works against trust. <strong>Fix:</strong> an explicit date or condition.</p></div>
+          <span class="finding__ref">Credibility</span>
+        </li>
+      </ol>
+      <div class="cs__body wire">
+        <p><strong>Suggested order:</strong> first the two accessibility issues, which are low effort; then standardizing the buttons; finally, the offer copy.</p>
+      </div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="aprendi">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="aprendi">What I take away</h2></div>
+      <div class="cs__body wire">
+        <ul class="cs__list">
+          <li><strong>Accessibility is quality for everyone.</strong> Clear contrast and labels help anyone, not just people using assistive technology.</li>
+          <li><strong>A good diagnosis is actionable.</strong> A prioritized list is worth more than a long report.</li>
+        </ul>
+      </div>
+    </section>
+
+    <a class="cs__next wire" href="../operacao-eventos/" style="--accent:var(--c2)">
+      <span class="cs__label">Back to the first case</span>
+      <strong>Event operations, from kiosk to POS <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <ul class="contact__links wire">
+      <li><a href="mailto:contato@julianabarcelos.com.br">email</a></li>
+      <li><a href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a></li>
+    </ul>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../../../js/main.js" defer></script>
+</body>
+</html>

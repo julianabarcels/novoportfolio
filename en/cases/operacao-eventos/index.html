@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event operations, from kiosk to POS · Juliana Barcelos</title>
+  <meta name="description" content="Case study: how I built Dex’s self-service kiosk and POS terminal from scratch, used at events, bars and restaurants.">
+  <link rel="alternate" hreflang="pt-BR" href="/cases/operacao-eventos/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c2)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="../../" aria-label="Juliana Barcelos, home">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main">
+      <a href="../../#work" style="--accent:var(--c2)">work</a>
+      <a href="../../#about" style="--accent:var(--c3)">about</a>
+      <a href="../../#contact" style="--accent:var(--c1)">contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/cases/operacao-eventos/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" href="./" hreflang="en" aria-current="true">EN</a>
+    </div>
+  </header>
+
+  <main class="cs">
+    <a class="cs__back wire" href="../../#work"><span aria-hidden="true">←</span> all work</a>
+
+    <!-- Abertura -->
+    <header class="cs__hero">
+      <p class="cs__eyebrow wire"><span class="case__n">01</span>Dex · POS and kiosk</p>
+      <h1 class="cs__title wire">Event operations, <strong>from kiosk to POS</strong></h1>
+      <p class="cs__lead wire">As Dex’s only designer, I built the self-service kiosk and the POS from scratch for packed events, bars and restaurants: two products that have to work fast, with lines, noise and low light.</p>
+
+      <dl class="cs__facts wire">
+        <div><dt>My role</dt><dd>Sole designer: research, flows, UI and design system</dd></div>
+        <div><dt>Timeline</dt><dd>2023 – 2026</dd></div>
+        <div><dt>Platforms</dt><dd>1080×1920 kiosk · POS terminal · web portal</dd></div>
+      </dl>
+    </header>
+
+    <figure class="cs__cover wire">
+      <div class="cs__stage">
+        <img src="../../../assets/img/op/totem-descanso.webp" alt="Kiosk at rest: blue screen with the Dex brand and a “tap to start” prompt" width="507" height="900">
+        <img src="../../../assets/img/op/totem-cardapio.webp" alt="Kiosk: menu with product photos organized by category" width="619" height="1100">
+        <img src="../../../assets/img/op/pos-inicio.webp" alt="POS: home screen with shortcuts for sales, registration and reports" width="507" height="900">
+        <img src="../../../assets/img/op/pos-historico.webp" alt="POS: tab history with orders and totals" width="619" height="1100">
+      </div>
+    </figure>
+
+    <!-- Resumo rápido -->
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">In 30 seconds</h2>
+      <ul>
+        <li><strong>The problem:</strong> ordering and paying at events is slow, and every minute in line is a lost sale for Dex’s clients.</li>
+        <li><strong>What I did:</strong> I designed the self-service kiosk and the waiter’s POS as a single system, with the same cashless card, the same menu and the same visual language.</li>
+        <li><strong>What changed:</strong> the kiosk and the POS now work as one system, sharing the same card, the same menu and the same error states.</li>
+      </ul>
+    </section>
+
+    <!-- Contexto -->
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Context</h2></div>
+      <div class="cs__body wire">
+        <p>Dex sells technology to people who run events, bars and restaurants: guests load credit onto a cashless card, spend with it, and the organizer follows everything in real time. When I joined, the company needed its own products for both ends of service: the guest who orders on their own and the waiter working through the crowd.</p>
+        <p>The context of use drives almost every decision. People are standing, in a hurry, sometimes in low light and loud noise, and the operator may be on their first day. There is no “users will learn over time”: the interface has to work the first time.</p>
+      </div>
+    </section>
+
+    <!-- Desafio -->
+    <section class="cs__section" aria-labelledby="desafio">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="desafio">The challenge</h2></div>
+      <div class="cs__body wire">
+        <p class="cs__quote">How do we make ordering, top-ups and payment happen in seconds, on two very different devices, without the guest or the operator having to think?</p>
+        <ul class="cs__list">
+          <li><strong>Two screens, two realities.</strong> The kiosk is large, vertical and used by people who have never seen the system. The POS is small, used one-handed by someone who repeats the same flow hundreds of times a night.</li>
+          <li><strong>Money on the line.</strong> A wrong amount, a duplicate payment or a blocked card means losses and arguments on the spot, with a line waiting behind.</li>
+          <li><strong>A living product.</strong> Each client has its own menu, fees and rules, all configured in the web portal.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Decisões -->
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="decisoes">Decisions that made a difference</h2></div>
+      <div class="cs__body">
+
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Big shortcuts for what happens a hundred times a night</h3>
+            <p>On the POS, the home screen became a grid of large shortcuts with icon and label instead of a list menu. The most frequent actions, selling by token and selling by tab, sit at the top, within thumb’s reach. Operators don’t read, they recognize.</p>
+          </div>
+          <div class="cs__shots cs__shots--1"><img src="../../../assets/img/op/pos-inicio.webp" alt="POS shortcut grid: token sale, tab sale, register, reports, read tab, close bill, checkout, settings" width="507" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Top-ups without typing: preset amounts, keypad only if needed</h3>
+            <p>On the kiosk, top-up opens with the current balance and offers preset amounts (+5, +10, +50…). The keypad is still there, but a typical top-up should take a single tap. The pay button only lights up once there’s a valid amount.</p>
+          </div>
+          <div class="cs__shots cs__shots--1"><img src="../../../assets/img/op/totem-recarga.webp" alt="Kiosk: top-up screen with balance, preset amount buttons and keypad" width="507" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Splitting the bill without a calculator</h3>
+            <p>A bar table rarely pays all at once. Split payment divides the total, shows what’s been paid and what’s left, and records each part with its payment method and a clear status: paid or pending. If one part fails, it can be synced again on its own, without redoing the others.</p>
+          </div>
+          <div class="cs__shots cs__shots--1"><img src="../../../assets/img/op/pos-pagamento-multiplo.webp" alt="POS: split payment with the total divided into three parts, two paid and one pending" width="507" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>A tab closing screen that explains its own total</h3>
+            <p>When closing, each tab lists its items, including add-ons for build-your-own products, and the final summary breaks out consumption, bonus, partial payments, credit and service fee. When a guest asks “why is it this much?”, the answer is already on screen.</p>
+          </div>
+          <div class="cs__shots cs__shots--1 cs__shots--tall"><img src="../../../assets/img/op/pos-fechamento.webp" alt="POS: tab closing with items, add-ons and amount summary" width="366" height="1400" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Estados -->
+    <section class="cs__section cs__section--wide" aria-labelledby="estados">
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="estados">Designing for when things go wrong</h2></div>
+      <div class="cs__body wire">
+        <p>The happy path is the smallest part of the job. A card can be out of balance, blocked, unregistered or simply unreadable. For each case I designed a state with its own color, icon and message, always in the same structure, so guests understand what happened without calling anyone.</p>
+      </div>
+      <div class="cs__states wire">
+        <figure><img src="../../../assets/img/op/totem-ok.webp" alt="Green state: card read successfully" width="507" height="900" loading="lazy"><figcaption><i style="--s:#4bcd6d"></i>All good</figcaption></figure>
+        <figure><img src="../../../assets/img/op/totem-atencao.webp" alt="Orange state: warning, no top-ups to refund" width="507" height="900" loading="lazy"><figcaption><i style="--s:#ed975d"></i>Warning</figcaption></figure>
+        <figure><img src="../../../assets/img/op/totem-sem-consumo.webp" alt="Cyan state: card with no spending" width="394" height="700" loading="lazy"><figcaption><i style="--s:#4dcccc"></i>No spending</figcaption></figure>
+        <figure><img src="../../../assets/img/op/totem-nao-cadastrado.webp" alt="Navy state: card not registered" width="394" height="700" loading="lazy"><figcaption><i style="--s:#1f3e62"></i>Not registered</figcaption></figure>
+        <figure><img src="../../../assets/img/op/totem-bloqueado.webp" alt="Red state: card blocked" width="507" height="900" loading="lazy"><figcaption><i style="--s:#e06968"></i>Blocked</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Fio entre canais -->
+    <section class="cs__section cs__section--wide" aria-labelledby="sistema">
+      <div class="cs__side"><span class="cs__num">05</span><h2 id="sistema">One feature, three people</h2></div>
+      <div class="cs__body wire">
+        <p>Build-your-own products, like popcorn with bacon or a sandwich with extras, show why the kiosk and the POS had to be designed together. The same rule shows up in three ways, for three different people:</p>
+      </div>
+      <ol class="cs__flow wire">
+        <li>
+          <span class="cs__flow-step">1 · manager, in the portal</span>
+          <img src="../../../assets/img/op/portal-cadastro-produto.webp" alt="Web portal: product setup with the build-your-own option" width="1300" height="1233" loading="lazy">
+          <p>Turns on “build-your-own” and sets the add-ons and limits.</p>
+        </li>
+        <li>
+          <span class="cs__flow-step">2 · guest, at the kiosk</span>
+          <img src="../../../assets/img/op/totem-acrescimos.webp" alt="Kiosk: add-on selection with product photo and subtotal" width="507" height="900" loading="lazy">
+          <p>Picks add-ons with photo, price and limit in view.</p>
+        </li>
+        <li>
+          <span class="cs__flow-step">3 · waiter, on the POS</span>
+          <img src="../../../assets/img/op/pos-acrescimos.webp" alt="POS: add-on selection in a drawer with subtotal" width="507" height="900" loading="lazy">
+          <p>Builds the same order in a compact drawer, one-handed.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Resultado -->
+    <section class="cs__section" aria-labelledby="resultado">
+      <div class="cs__side"><span class="cs__num">06</span><h2 id="resultado">Outcome</h2></div>
+      <div class="cs__body wire">
+        <div class="cs__stats">
+          <div><strong>2</strong><span>products built from scratch: kiosk and POS</span></div>
+          <div><strong>5</strong><span>card states designed for the kiosk</span></div>
+          <div><strong>1</strong><span>visual language shared with the portal and the design system</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aprendizados -->
+    <section class="cs__section" aria-labelledby="aprendi">
+      <div class="cs__side"><span class="cs__num">07</span><h2 id="aprendi">What I take away</h2></div>
+      <div class="cs__body wire">
+        <ul class="cs__list">
+          <li><strong>Context of use beats preference.</strong> At an event, contrast, touch target size and fewer steps matter more than any aesthetic detail.</li>
+          <li><strong>Being the only designer demands a system.</strong> Without a design system, every new screen would be a decision from scratch.</li>
+          <li><strong>Errors are interface too.</strong> Designing every failure with care is what prevents support calls and arguments in line.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Próximo -->
+    <a class="cs__next wire" href="../portal-gestao/" style="--accent:var(--c3)">
+      <span class="cs__label">Next case</span>
+      <strong>A management portal for closing the books <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <ul class="contact__links wire">
+      <li><a href="mailto:contato@julianabarcelos.com.br">email</a></li>
+      <li><a href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a></li>
+    </ul>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../../../js/main.js" defer></script>
+</body>
+</html>
