@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UX and accessibility audits · Juliana Barcelos</title>
-  <meta name="description" content="Case study: UX and accessibility audits at Apollo Growth.">
+  <title>QuantGenie: a financial product site, with AI in the process · Juliana Barcelos</title>
+  <meta name="description" content="Case study: the QuantGenie website at Apollo Growth, with AI-assisted accessibility (WCAG) review done in Figma.">
   <link rel="alternate" hreflang="pt-BR" href="/cases/auditorias-ux/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,94 +43,60 @@
   <main class="cs">
     <a class="cs__back wire" href="../../#work"><span aria-hidden="true">←</span> all work</a>
     <header class="cs__hero">
-      <p class="cs__eyebrow wire"><span class="case__n">04</span>Apollo Growth · audits</p>
-      <h1 class="cs__title wire">UX and <strong>accessibility audits</strong></h1>
-      <p class="cs__lead wire">At Apollo Growth, I evaluate client websites and products and turn the diagnosis into a prioritized list of fixes the client’s team can actually ship.</p>
-      <dl class="cs__facts wire">
-        <div><dt>My role</dt><dd>UX/UI Designer: audit, recommendations and redesign</dd></div>
-        <div><dt>Timeline</dt><dd>2026 – present</dd></div>
-        <div><dt>Deliverables</dt><dd>Audit reports, prototypes and websites</dd></div>
-        <div><dt>References</dt><dd>WCAG, Nielsen’s heuristics</dd></div>
-      </dl>
+      <p class="cs__eyebrow wire"><span class="case__n">04</span>Apollo Growth · QuantGenie</p>
+      <h1 class="cs__title wire">A financial product, <strong>explained for skeptics</strong></h1>
+      <p class="cs__lead wire">At Apollo Growth, I designed the website for QuantGenie, a platform that automates investment strategies. Visitors arrive skeptical, and the product is complex. I use Claude inside Figma to review accessibility and speed up building screens; the decisions and the validation are mine.</p>
+      <dl class="cs__facts wire"><div><dt>My role</dt><dd>UX/UI Designer: structure, UI and accessibility review</dd></div><div><dt>Timeline</dt><dd>2026 – present</dd></div><div><dt>Deliverables</dt><dd>Homepage, landing pages, guide pages · desktop and mobile</dd></div><div><dt>Tools</dt><dd>Figma + Claude · WCAG 2.2</dd></div></dl>
     </header>
+
+    <figure class="cs__cover cs__cover--web wire"><img src="../../../assets/img/qg/marketplace.webp" alt="The “Two sides. One marketplace.” section of the QuantGenie site: a light card for strategy builders and a dark card for subscribers" width="1280" height="1093"></figure>
 
     <section class="cs__tldr wire" aria-labelledby="tldr">
       <h2 id="tldr" class="cs__label">In 30 seconds</h2>
       <ul>
-        <li><strong>The problem:</strong> clients know something isn’t working on their site, but not what or where to start.</li>
-        <li><strong>What I do:</strong> I assess usability and accessibility, rank each issue by impact and effort, and show how to fix it.</li>
-        <li><strong>What changes:</strong> the client walks away with a short list of what to fix first, not a report nobody reads.</li>
+        <li><strong>The problem:</strong> explaining an automated trading product to two different audiences who have seen plenty of empty promises.</li>
+        <li><strong>What I did:</strong> the homepage, landing pages for strategy builders and buyers, and guide pages, with WCAG review done in Figma.</li>
+        <li><strong>What changes:</strong> accessibility gets solved before development, not after, when fixing costs more.</li>
       </ul>
     </section>
 
-    <section class="cs__section" aria-labelledby="processo">
-      <div class="cs__side"><span class="cs__num">01</span><h2 id="processo">How I work</h2></div>
-      <div class="cs__body wire">
-        <ul class="cs__list">
-          <li><strong>Understand the goal.</strong> What the site needs to do for the business: sell, capture leads, inform.</li>
-          <li><strong>Evaluate.</strong> I walk through the main flows checking usability heuristics and accessibility criteria such as contrast, keyboard navigation, labels and heading hierarchy.</li>
-          <li><strong>Prioritize.</strong> Each finding gets a severity and an effort estimate, so the client tackles what matters most first.</li>
-          <li><strong>Show the solution.</strong> When it makes sense, I deliver the fix designed, not just the problem.</li>
-        </ul>
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Context</h2></div>
+      <div class="cs__body wire"><p>QuantGenie has two sides: the <em>Builder</em>, who describes a strategy in plain language, tests it and publishes it, and the <em>Buyer</em>, who subscribes to a ready-made strategy and runs it in their own brokerage. Both arrive wary of scams, so every section has to prove before it asks.</p><p>Because it’s a market with its own rules and language, every screen also got extra care for clarity: numbers explained, nothing hidden and the same vocabulary from start to finish.</p></div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="decisoes">Decisions that made a difference</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Two audiences, two tones</h3><p>Builders and buyers ask different questions. Each side got a card with its own tone, light for the Builder and dark for the Buyer, and that association carries into each landing page. Visitors recognize themselves before they read.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/marketplace.webp" alt="Builder (light) and Buyer (dark) cards side by side" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Showing what you subscribe to, piece by piece</h3><p>Instead of a paragraph about transparency, a strategy card appears annotated: market, who built it, performance on the same terms and price. Four numbers, four answers.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/card.webp" alt="Strategy card with four numbered callouts explaining each part" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Pricing without fine print</h3><p>Three plans in the same format, the most popular highlighted and the free trial flagged on each plan that has it. The yearly price sits right under the monthly one.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/pricing.webp" alt="Pricing table with Lite, Pro (highlighted) and Quant plans" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text"><h3>Mobile designed, not shrunk</h3><p>On phones, the two sides become stacked blocks with the same contrast and thumb-sized buttons. Every page has its own 390 px version.</p></div>
+          <div class="cs__shots cs__shots--tall"><img src="../../../assets/img/qg/mobile-marketplace.webp" alt="Mobile version of the Builder and Buyer section with stacked cards" loading="lazy"></div>
+        </article>
       </div>
     </section>
 
-    <section class="cs__section cs__section--wide" aria-labelledby="exemplo">
-      <div class="cs__side"><span class="cs__num">02</span><h2 id="exemplo">Example: QuantGenie</h2></div>
-      <div class="cs__body wire">
-        <p>A <a class="cs__link" href="https://www.quantgenie.ai/" target="_blank" rel="noopener">QuantGenie</a> is an automated investment strategy platform and an Apollo Growth client. Below is a quick review of its homepage in the format I deliver: what already works, what to fix and in what order.</p>
-      </div>
-      <ol class="findings wire">
-        <li class="finding">
-          <span class="audit__tag audit__tag--ok">✓</span>
-          <div><h3>A clear value proposition right away</h3>
-          <p>“Your strategy. Your brokerage. On autopilot.” and three short promises (free trial, no code, runs in your broker) answer what it is and why to trust it before any scrolling.</p></div>
-          <span class="finding__ref">keep</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--ok">✓</span>
-          <div><h3>Proof before the ask</h3>
-          <p>Supported brokers and usage numbers appear right below the fold, before asking for sign-up. For a skeptical investor, that’s the right order.</p></div>
-          <span class="finding__ref">keep</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--warn">AA</span>
-          <div><h3>Hero video with sound</h3>
-          <p>The “Sound on” button suggests an autoplaying video. <strong>Fix:</strong> make sure it starts muted, can be paused and has captions.</p></div>
-          <span class="finding__ref">WCAG 1.2.2 · 2.2.2</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--warn">AA</span>
-          <div><h3>Links that only make sense in context</h3>
-          <p>“See our methodology”, “How the tests work” and “Learn about building” don’t say where they go when read on their own, as a screen reader does. <strong>Fix:</strong> link text that names the destination.</p></div>
-          <span class="finding__ref">WCAG 2.4.4</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--bad">!</span>
-          <div><h3>Same action, different names</h3>
-          <p>“Get Started” goes to login, “Start your free trial” goes to pricing, and the same button appears with different capitalization. <strong>Fix:</strong> one verb per destination, always the same.</p></div>
-          <span class="finding__ref">Heuristic 4 · consistency</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--bad">!</span>
-          <div><h3>An offer with no deadline</h3>
-          <p>“Limited time: all Open Beta users get unlimited token usage” doesn’t say until when. For people already wary of promises, that works against trust. <strong>Fix:</strong> an explicit date or condition.</p></div>
-          <span class="finding__ref">Credibility</span>
-        </li>
-      </ol>
-      <div class="cs__body wire">
-        <p><strong>Suggested order:</strong> first the two accessibility issues, which are low effort; then standardizing the buttons; finally, the offer copy.</p>
-      </div>
+    <section class="cs__section cs__section--wide" aria-labelledby="ia">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="ia">How I use AI</h2></div>
+      <div class="cs__body wire"><p class="cs__quote">AI comes in as a second reviewer, fast and tireless. The final call is still mine.</p></div>
+      <ol class="ai-flow wire"><li><span class="cs__flow-step">1 · I design</span><p>Structure, hierarchy and UI in Figma.</p></li><li><span class="cs__flow-step">2 · Claude reviews</span><p>It reads the file and flags what could fail WCAG: contrast, text and touch target size, heading order, labels.</p></li><li><span class="cs__flow-step">3 · I validate</span><p>I check each flag, discard false positives and decide how to fix it without losing the brand.</p></li><li><span class="cs__flow-step">4 · it ships right</span><p>Fixes happen in Figma, before handoff. Development receives screens already reviewed.</p></li></ol>
+      <div class="cs__body cs__body--after wire"><p>I also use Claude to speed up building: section variations and layout adaptations come together faster, while I keep direction and finish. The limit is clear: AI reads the file, not the person. Whether the page convinces, whether the tone is right and whether the content makes sense to a skeptic is still my judgment.</p></div>
     </section>
 
     <section class="cs__section" aria-labelledby="aprendi">
-      <div class="cs__side"><span class="cs__num">03</span><h2 id="aprendi">What I take away</h2></div>
-      <div class="cs__body wire">
-        <ul class="cs__list">
-          <li><strong>Accessibility is quality for everyone.</strong> Clear contrast and labels help anyone, not just people using assistive technology.</li>
-          <li><strong>A good diagnosis is actionable.</strong> A prioritized list is worth more than a long report.</li>
-        </ul>
-      </div>
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="aprendi">What I take away</h2></div>
+      <div class="cs__body wire"><ul class="cs__list"><li><strong>Early accessibility is cheaper.</strong> Fixing contrast in Figma takes minutes; after code, it becomes a sprint task.</li><li><strong>AI is great at checklists, not context.</strong> It catches what I’d miss when tired; I catch what it doesn’t understand.</li><li><strong>Trust is designed.</strong> In a financial product, showing before asking beats any catchy line.</li></ul></div>
     </section>
 
     <a class="cs__next wire" href="../operacao-eventos/" style="--accent:var(--c2)">

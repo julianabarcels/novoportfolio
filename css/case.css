@@ -145,3 +145,12 @@ mark.todo{background:#fff1b8;color:var(--ink);padding:1px 4px;border-radius:4px;
   .cs__hero>.cs__facts{grid-column:1/-1;grid-row:auto}
   .cs__facts dd{overflow-wrap:anywhere}
 }
+
+/* Fluxo de IA */
+.ai-flow{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ai-flow li{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:20px;background:#fff;position:relative}
+.ai-flow li:nth-child(3){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,#fff)}
+.ai-flow p{font-size:15px;line-height:1.55;color:var(--ink-2)}
+.cs__body--after{grid-column:2}
+@media (max-width:900px){.ai-flow{grid-template-columns:1fr 1fr}.cs__body--after{grid-column:auto}}
+@media (max-width:560px){.ai-flow{grid-template-columns:1fr}}

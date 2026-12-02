@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Auditorias de UX e acessibilidade · Juliana Barcelos</title>
-  <meta name="description" content="Case: auditorias de UX e acessibilidade na Apollo Growth.">
+  <title>QuantGenie: um site de produto financeiro, com IA no processo · Juliana Barcelos</title>
+  <meta name="description" content="Case: o site da QuantGenie na Apollo Growth, com revisão de acessibilidade (WCAG) feita com IA ainda no Figma.">
   <link rel="alternate" hreflang="en" href="/en/cases/auditorias-ux/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,94 +43,60 @@
   <main class="cs">
     <a class="cs__back wire" href="../../#trabalhos"><span aria-hidden="true">←</span> todos os trabalhos</a>
     <header class="cs__hero">
-      <p class="cs__eyebrow wire"><span class="case__n">04</span>Apollo Growth · auditorias</p>
-      <h1 class="cs__title wire">Auditorias de UX <strong>e acessibilidade</strong></h1>
-      <p class="cs__lead wire">Na Apollo Growth, avalio sites e produtos de clientes e transformo o diagnóstico em uma lista de correções priorizada, que o time do cliente consegue executar.</p>
-      <dl class="cs__facts wire">
-        <div><dt>Meu papel</dt><dd>UX/UI Designer: auditoria, recomendações e redesign</dd></div>
-        <div><dt>Período</dt><dd>2026 – agora</dd></div>
-        <div><dt>Entregas</dt><dd>Relatórios de auditoria, protótipos e sites</dd></div>
-        <div><dt>Referências</dt><dd>WCAG, heurísticas de Nielsen</dd></div>
-      </dl>
+      <p class="cs__eyebrow wire"><span class="case__n">04</span>Apollo Growth · QuantGenie</p>
+      <h1 class="cs__title wire">Um produto financeiro, <strong>explicado para quem desconfia</strong></h1>
+      <p class="cs__lead wire">Na Apollo Growth, desenhei o site da QuantGenie, uma plataforma que automatiza estratégias de investimento. O público chega desconfiado, e o produto é complexo. Uso o Claude dentro do Figma para revisar acessibilidade e acelerar a montagem das telas; as decisões e a validação são minhas.</p>
+      <dl class="cs__facts wire"><div><dt>Meu papel</dt><dd>UX/UI Designer: estrutura, interface e revisão de acessibilidade</dd></div><div><dt>Período</dt><dd>2026 – agora</dd></div><div><dt>Entregas</dt><dd>Home, landing pages, páginas-guia · desktop e mobile</dd></div><div><dt>Ferramentas</dt><dd>Figma + Claude · WCAG 2.2</dd></div></dl>
     </header>
+
+    <figure class="cs__cover cs__cover--web wire"><img src="../../assets/img/qg/marketplace.webp" alt="Seção “Two sides. One marketplace.” do site da QuantGenie: card claro para quem cria estratégias e card escuro para quem assina" width="1280" height="1093"></figure>
 
     <section class="cs__tldr wire" aria-labelledby="tldr">
       <h2 id="tldr" class="cs__label">Em 30 segundos</h2>
       <ul>
-        <li><strong>O problema:</strong> clientes sabem que algo não vai bem no site, mas não sabem o quê nem por onde começar.</li>
-        <li><strong>O que eu faço:</strong> avalio usabilidade e acessibilidade, classifico cada problema por impacto e esforço e mostro como corrigir.</li>
-        <li><strong>O que muda:</strong> o cliente sai com uma lista curta do que corrigir primeiro, e não com um relatório que ninguém lê.</li>
+        <li><strong>O problema:</strong> explicar um produto de trading automatizado para dois públicos diferentes, que já viram muita promessa vazia.</li>
+        <li><strong>O que eu fiz:</strong> home, landing pages de quem cria e de quem assina estratégias e páginas-guia, com revisão de WCAG ainda no Figma.</li>
+        <li><strong>O que muda:</strong> acessibilidade resolvida antes do desenvolvimento, e não depois, quando corrigir custa mais.</li>
       </ul>
     </section>
 
-    <section class="cs__section" aria-labelledby="processo">
-      <div class="cs__side"><span class="cs__num">01</span><h2 id="processo">Como eu trabalho</h2></div>
-      <div class="cs__body wire">
-        <ul class="cs__list">
-          <li><strong>Entender o objetivo.</strong> O que o site precisa fazer pelo negócio: vender, captar contato, informar.</li>
-          <li><strong>Avaliar.</strong> Percorro os fluxos principais checando heurísticas de usabilidade e critérios de acessibilidade, como contraste, navegação por teclado, rótulos e hierarquia de títulos.</li>
-          <li><strong>Priorizar.</strong> Cada achado ganha severidade e esforço estimado, para o cliente atacar primeiro o que mais importa.</li>
-          <li><strong>Mostrar a solução.</strong> Quando faz sentido, entrego a correção desenhada, não só o problema.</li>
-        </ul>
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Contexto</h2></div>
+      <div class="cs__body wire"><p>A QuantGenie tem dois lados: o <em>Builder</em>, que descreve uma estratégia em linguagem natural, testa e publica, e o <em>Buyer</em>, que assina uma estratégia pronta e roda na própria corretora. Os dois chegam com medo de golpe, então cada seção precisa provar antes de pedir.</p><p>Como é um mercado com regras e linguagem própria, cada tela também passou por um cuidado extra com clareza: números explicados, nada escondido e o mesmo vocabulário do começo ao fim.</p></div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="decisoes">Decisões que fizeram diferença</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Dois públicos, duas cores</h3><p>Quem cria e quem assina têm perguntas diferentes. Cada lado ganhou um card com tom próprio, claro para o Builder e escuro para o Buyer, e essa associação se repete nas landing pages de cada um. O visitante se reconhece antes de ler.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/qg/marketplace.webp" alt="Cards de Builder (claro) e Buyer (escuro) lado a lado" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Mostrar o que se assina, peça por peça</h3><p>Em vez de um parágrafo sobre transparência, o card de uma estratégia aparece anotado: mercado, quem criou, desempenho nos mesmos termos e preço. Quatro números, quatro respostas.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/qg/card.webp" alt="Card de estratégia com quatro marcações numeradas explicando cada parte" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Preço sem letra miúda</h3><p>Três planos com o mesmo formato, o mais escolhido em destaque e o teste grátis marcado em cada um que tem. O valor anual aparece logo abaixo do mensal.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/qg/pricing.webp" alt="Tabela de preços com os planos Lite, Pro (em destaque) e Quant" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text"><h3>Mobile pensado, não encolhido</h3><p>No celular, os dois lados viram blocos empilhados, com o mesmo contraste e botões do tamanho do dedo. Cada página tem a versão de 390 px desenhada à parte.</p></div>
+          <div class="cs__shots cs__shots--tall"><img src="../../assets/img/qg/mobile-marketplace.webp" alt="Versão mobile da seção de Builder e Buyer, com os cards empilhados" loading="lazy"></div>
+        </article>
       </div>
     </section>
 
-    <section class="cs__section cs__section--wide" aria-labelledby="exemplo">
-      <div class="cs__side"><span class="cs__num">02</span><h2 id="exemplo">Exemplo: QuantGenie</h2></div>
-      <div class="cs__body wire">
-        <p>A <a class="cs__link" href="https://www.quantgenie.ai/" target="_blank" rel="noopener">QuantGenie</a> é uma plataforma de estratégias de investimento automatizadas e cliente da Apollo Growth. Abaixo, uma leitura rápida da home no formato que eu entrego: o que já funciona, o que corrigir e em que ordem.</p>
-      </div>
-      <ol class="findings wire">
-        <li class="finding">
-          <span class="audit__tag audit__tag--ok">✓</span>
-          <div><h3>Proposta clara logo de cara</h3>
-          <p>“Your strategy. Your brokerage. On autopilot.” e três garantias curtas (teste grátis, sem código, roda na sua corretora) respondem o que é e por que confiar antes de qualquer rolagem.</p></div>
-          <span class="finding__ref">manter</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--ok">✓</span>
-          <div><h3>Prova antes do pedido</h3>
-          <p>As corretoras compatíveis e os números de uso aparecem logo abaixo do topo, antes de pedir cadastro. Para um investidor desconfiado, é a ordem certa.</p></div>
-          <span class="finding__ref">manter</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--warn">AA</span>
-          <div><h3>Vídeo do topo com som</h3>
-          <p>O botão “Sound on” indica vídeo automático. <strong>Correção:</strong> garantir que ele comece mudo, possa ser pausado e tenha legenda.</p></div>
-          <span class="finding__ref">WCAG 1.2.2 · 2.2.2</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--warn">AA</span>
-          <div><h3>Links que só fazem sentido no contexto</h3>
-          <p>“See our methodology”, “How the tests work” e “Learn about building” não dizem para onde levam quando lidos sozinhos, como faz um leitor de tela. <strong>Correção:</strong> textos que nomeiem o destino.</p></div>
-          <span class="finding__ref">WCAG 2.4.4</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--bad">!</span>
-          <div><h3>Mesma ação, nomes diferentes</h3>
-          <p>“Get Started” leva ao login, “Start your free trial” leva aos preços, e o mesmo botão aparece com maiúsculas diferentes. <strong>Correção:</strong> um verbo para cada destino, sempre igual.</p></div>
-          <span class="finding__ref">Heurística 4 · consistência</span>
-        </li>
-        <li class="finding">
-          <span class="audit__tag audit__tag--bad">!</span>
-          <div><h3>Oferta sem prazo</h3>
-          <p>“Limited time: all Open Beta users get unlimited token usage” não diz até quando. Para quem já desconfia de promessas, isso pesa contra. <strong>Correção:</strong> data ou condição explícita.</p></div>
-          <span class="finding__ref">Credibilidade</span>
-        </li>
-      </ol>
-      <div class="cs__body wire">
-        <p><strong>Ordem sugerida:</strong> primeiro os dois pontos de acessibilidade, que têm esforço baixo; depois a padronização dos botões; por fim, o texto da oferta.</p>
-      </div>
+    <section class="cs__section cs__section--wide" aria-labelledby="ia">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="ia">Como eu uso IA</h2></div>
+      <div class="cs__body wire"><p class="cs__quote">A IA entra como uma segunda revisora, rápida e incansável. O olhar final continua sendo meu.</p></div>
+      <ol class="ai-flow wire"><li><span class="cs__flow-step">1 · eu desenho</span><p>Estrutura, hierarquia e interface no Figma.</p></li><li><span class="cs__flow-step">2 · o Claude revisa</span><p>Lê o arquivo e aponta o que pode falhar na WCAG: contraste, tamanho de texto e de toque, ordem de títulos, rótulos.</p></li><li><span class="cs__flow-step">3 · eu valido</span><p>Confiro cada apontamento, descarto falsos positivos e decido como corrigir sem perder a identidade da marca.</p></li><li><span class="cs__flow-step">4 · sai certo</span><p>O ajuste acontece no Figma, antes do handoff. O desenvolvimento recebe a tela já revisada.</p></li></ol>
+      <div class="cs__body cs__body--after wire"><p>Também uso o Claude para acelerar a montagem: variações de seção e adaptações de layout saem mais rápido, e eu fico com a direção e o acabamento. O limite é claro: a IA lê o arquivo, não a pessoa. Se a página convence, se o tom está certo e se o conteúdo faz sentido para quem desconfia, isso continua sendo julgamento meu.</p></div>
     </section>
 
     <section class="cs__section" aria-labelledby="aprendi">
-      <div class="cs__side"><span class="cs__num">03</span><h2 id="aprendi">O que eu levo</h2></div>
-      <div class="cs__body wire">
-        <ul class="cs__list">
-          <li><strong>Acessibilidade é qualidade para todos.</strong> Contraste e rótulos claros ajudam qualquer pessoa, não só quem usa tecnologia assistiva.</li>
-          <li><strong>Diagnóstico bom é executável.</strong> Uma lista priorizada vale mais do que um relatório longo.</li>
-        </ul>
-      </div>
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="aprendi">O que eu levo</h2></div>
+      <div class="cs__body wire"><ul class="cs__list"><li><strong>Acessibilidade cedo sai mais barata.</strong> Corrigir contraste no Figma leva minutos; depois do código, vira tarefa de sprint.</li><li><strong>IA é ótima em checklist, não em contexto.</strong> Ela encontra o que eu deixaria passar por cansaço; eu encontro o que ela não entende.</li><li><strong>Confiança se desenha.</strong> Em produto financeiro, mostrar antes de pedir vale mais do que qualquer frase de efeito.</li></ul></div>
     </section>
 
     <a class="cs__next wire" href="../operacao-eventos/" style="--accent:var(--c2)">
