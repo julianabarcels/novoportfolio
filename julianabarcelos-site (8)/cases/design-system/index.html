@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Um sistema, três plataformas · Juliana Barcelos</title>
+  <meta name="description" content="Case: o design system da Dex, compartilhado entre totem, maquininha e portal web.">
+  <link rel="alternate" hreflang="en" href="/en/cases/design-system/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=5">
+  <link rel="stylesheet" href="../../css/case.css?v=5">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c1)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Segredo: jogo de alinhamento">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Principal"><a href="/#trabalhos" style="--accent:var(--c2)">trabalhos</a><a href="/#sobre" style="--accent:var(--c3)">sobre</a><a href="/curriculo/" style="--accent:var(--c1)">currículo</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brasil · remoto</span>
+    <div class="lang" role="group" aria-label="Idioma">
+      <a class="lang__opt is-active" aria-current="true" href="/cases/design-system/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt" href="/en/cases/design-system/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener">fale comigo</a>
+  </header>
+
+  <main class="cs">
+    <header class="cs__hero">
+      <h1 class="cs__title wire">Um sistema, <strong>três plataformas</strong></h1>
+      <dl class="cs__facts wire">
+        <div><dt>Meu papel</dt><dd>Criação e manutenção do design system</dd></div>
+        <div><dt>Período</dt><dd>2023 – 2026</dd></div>
+        <div><dt>Abrange</dt><dd>Totem · maquininha POS · portal web e mobile</dd></div>
+        <div><dt>Ferramenta</dt><dd>Figma: componentes, variantes e biblioteca</dd></div>
+      </dl>
+    </header>
+
+    <figure class="cs__cover cs__cover--web wire"><img src="../../assets/img/ds/icones.webp" alt="Biblioteca de ícones da Dex em traço cinza: cartão, dinheiro, carteira, local, relatórios, totem e outros" width="1440" height="696"></figure>
+
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">Resumindo</h2>
+      <ul>
+        <li><strong>O problema:</strong> três produtos crescendo ao mesmo tempo, com uma única designer, tendem a virar três produtos diferentes.</li>
+        <li><strong>O que eu fiz:</strong> defini uma base comum de cores, tipografia, ícones, estados e componentes, adaptada ao tamanho de cada tela.</li>
+        <li><strong>O que mudou:</strong> telas novas passaram a partir de peças prontas, com a mesma linguagem nos três canais.</li>
+      </ul>
+    </section>
+
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Contexto</h2></div>
+      <div class="cs__body wire">
+        <p>A Dex tinha três frentes ao mesmo tempo: o totem de autoatendimento, a maquininha do garçom e o portal de gestão. Sendo a única designer, eu não conseguiria desenhar cada tela à mão para sempre. O design system nasceu como uma necessidade prática, para ganhar velocidade sem perder consistência.</p>
+      </div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="decisoes">As escolhas que fizeram diferença</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Uma linguagem de estado para tudo</h3>
+            <p>Verde para sucesso, laranja para atenção, vermelho para erro e azul-marinho para informação. A mesma lógica vale para o cartão lido no totem, o pagamento na maquininha e o alerta de estoque no portal. Quem aprende em um canal entende nos outros.</p>
+          </div>
+          <div class="cs__shots cs__shots--1"><img src="../../assets/img/op/totem-ok.webp" alt="Estado de sucesso no totem" width="507" height="900" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Ícones próprios, no mesmo traço</h3>
+            <p>Criei uma biblioteca de ícones com o mesmo peso de linha e cantos arredondados, cobrindo o vocabulário do negócio: ficha, comanda, cartão cashless, carteira, local, totem. Eles funcionam do botão da maquininha ao menu do portal.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../assets/img/ds/icones.webp" alt="Biblioteca de ícones" width="1440" height="696" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Componentes com variantes de estado</h3>
+            <p>Cada componente já nasce com as variações de que o produto precisa. No gráfico de receita, por exemplo, a legenda funciona como filtro: ao escolher uma série, a outra fica em segundo plano, sem trocar de tela.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../assets/img/ds/grafico-2.webp" alt="Gráfico de receita com uma das séries em destaque e a outra esmaecida" width="992" height="340" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Listas que crescem sem quebrar</h3>
+            <p>Listas longas, como a de totens ativos, mostram os primeiros itens e abrem o resto sob demanda, com status em etiqueta e ações sempre no mesmo lugar.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../assets/img/ds/lista.webp" alt="Lista de totens com status ativo e botão ver mais" width="1030" height="341" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="canais">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="canais">A mesma peça em três tamanhos</h2></div>
+      <div class="cs__body wire"><p>O mesmo padrão de escolha de acréscimos, adaptado ao portal, ao totem e à maquininha: mesma hierarquia, mesmos controles de quantidade e mesma forma de mostrar o subtotal.</p></div>
+      <ol class="cs__flow wire">
+        <li><span class="cs__flow-step">portal web</span><img src="../../assets/img/op/portal-cadastro-produto.webp" alt="Cadastro de produto no portal" width="1300" height="1233" loading="lazy"><p>Desktop, com mais espaço para configurar.</p></li>
+        <li><span class="cs__flow-step">totem 1080×1920</span><img src="../../assets/img/op/totem-acrescimos.webp" alt="Acréscimos no totem" width="507" height="900" loading="lazy"><p>Toque grande e foto do produto.</p></li>
+        <li><span class="cs__flow-step">maquininha</span><img src="../../assets/img/op/pos-acrescimos.webp" alt="Acréscimos na maquininha" width="507" height="900" loading="lazy"><p>Compacto, para uma mão só.</p></li>
+      </ol>
+    </section>
+
+    <section class="cs__section" aria-labelledby="resultado">
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="resultado">Resultado</h2></div>
+      <div class="cs__body wire">
+        <div class="cs__stats">
+          <div><strong>3</strong><span>plataformas usando a mesma base</span></div>
+          <div><strong>100+</strong><span>ícones próprios na biblioteca</span></div>
+          <div><strong>~30%</strong><span>menos tempo para montar uma tela nova</span><small>estimativa</small></div>
+        </div>
+        <p class="cs__estimate">Como cheguei nos ~30%: telas novas passaram a sair de componentes prontos, com estados já desenhados, em vez de começar do zero e redesenhar sucesso, atenção e erro a cada vez.</p><p class="cs__estimate">Números marcados como estimativa vêm da minha observação do produto e da operação, não de uma medição formal.</p>
+      </div>
+    </section>
+
+    <a class="cs__next wire" href="../auditorias-ux/" style="--accent:var(--c4)">
+      <span class="cs__label">Quer ver mais um?</span>
+      <strong>Um produto financeiro, explicado para quem desconfia <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contato" class="contact">
+    <p class="contact__big wire">Bora <span class="u" style="--accent:var(--c2)">conversar?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copiado!">copiar</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/curriculo/">currículo</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Me chama no WhatsApp que eu respondo rapidinho, normalmente no mesmo dia.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Alinha no grid de 8</h2>
+      <button class="game__close" type="button" aria-label="Fechar">×</button>
+    </div>
+    <p class="game__hint">Arraste o quadrado até o contorno pontilhado. Designer de verdade acerta no pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Peça: use as setas para mover"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">de novo</button>
+  </dialog>
+
+  <script src="../../js/main.js?v=5" defer></script>
+</body>
+</html>
