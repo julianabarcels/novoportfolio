@@ -25,28 +25,23 @@
   </div>
 
   <header class="nav">
-    <a class="nav__brand" href="../../" aria-label="Juliana Barcelos, home">
+    <a class="nav__brand" href="/en/">
       <span class="nav__name">juliana barcelos</span>
       <span class="nav__role">ux/ui &amp; product designer</span>
     </a>
-    <nav class="nav__menu" aria-label="Main">
-      <a href="../../#work" style="--accent:var(--c2)">work</a>
-      <a href="../../#about" style="--accent:var(--c3)">about</a>
-      <a href="../../#contact" style="--accent:var(--c1)">contact</a>
-    </nav>
+    <nav class="nav__menu" aria-label="Main"><a href="/en/#work" style="--accent:var(--c2)">work</a><a href="/en/#about" style="--accent:var(--c3)">about</a><a href="/en/resume/" style="--accent:var(--c1)">resume</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brazil · remote</span>
     <div class="lang" role="group" aria-label="Language">
       <a class="lang__opt" href="/cases/portal-gestao/" hreflang="pt-BR">PT</a>
-      <a class="lang__opt is-active" href="./" hreflang="en" aria-current="true">EN</a>
+      <a class="lang__opt is-active" aria-current="true" href="/en/cases/portal-gestao/" hreflang="en">EN</a>
     </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">get in touch</a>
   </header>
 
   <main class="cs">
-    <a class="cs__back wire" href="../../#work"><span aria-hidden="true">←</span> all work</a>
 
     <header class="cs__hero">
-      <p class="cs__eyebrow wire"><span class="case__n">02</span>Dex · web portal</p>
       <h1 class="cs__title wire">A management portal <strong>for closing the books</strong></h1>
-      <p class="cs__lead wire">The admin side: dashboards, events, inventory, reports and money. I redesigned Dex’s portal so owners and managers can understand a night of sales in seconds, without being data analysts.</p>
       <dl class="cs__facts wire">
         <div><dt>My role</dt><dd>Sole designer: information architecture, flows, UI and design system</dd></div>
         <div><dt>Timeline</dt><dd>2023 – 2026</dd></div>
@@ -54,12 +49,10 @@
       </dl>
     </header>
 
-    <figure class="cs__cover cs__cover--web wire">
-      <img src="../../../assets/img/portal/login.webp" alt="Dex portal login screen, with the form on the left and a concert photo on the right" width="1366" height="768">
-    </figure>
+    <figure class="cs__cover cs__cover--reel wire"><button class="anim-pause anim-pause--reel" type="button" id="reel-pause" aria-pressed="false" data-on="Pause animation" data-off="Play animation"><span aria-hidden="true">❚❚</span><span class="anim-pause__txt">Pause animation</span></button><div class="reel"><img src="../../../assets/img/portal/dash-novo-completo.webp" alt="Redesigned portal dashboard"><img src="../../../assets/img/portal-eventos.webp" alt="Events screen with indicators"><img src="../../../assets/img/portal/estoque.webp" alt="Inventory dashboard by urgency level"><img src="../../../assets/img/portal/carteira.webp" alt="Wallet with statement grouped by day"></div></figure>
 
     <section class="cs__tldr wire" aria-labelledby="tldr">
-      <h2 id="tldr" class="cs__label">In 30 seconds</h2>
+      <h2 id="tldr" class="cs__label">In short</h2>
       <ul>
         <li><strong>The problem:</strong> the portal had the data but didn’t quickly answer what managers wanted to know: how much they sold, how people paid and what to do next.</li>
         <li><strong>What I did:</strong> I reorganized the dashboard around questions, linked each block to its full report, and standardized reports, inventory and wallet into one structure.</li>
@@ -72,13 +65,13 @@
       <div class="cs__body wire">
         <p>Everything that happens on the kiosk and the POS ends up in the portal: sales, top-ups, tabs, inventory and money in and out. Its users are bar owners, event managers and finance teams, people who know the business well and charts not so much.</p>
         <p>The most important moment of use is the end of the night, or the next morning: closing the books, checking who sold how much and deciding what to restock. Nobody wants to hunt for information then.</p>
-      </div>
+      <p>That moment set the tone for the project: whoever closes the books has worked all night, has little patience to search and needs answers, not loose data.</p></div>
     </section>
 
     <section class="cs__section" aria-labelledby="desafio">
       <div class="cs__side"><span class="cs__num">02</span><h2 id="desafio">The challenge</h2></div>
       <div class="cs__body wire">
-        <p class="cs__quote">How do we turn thousands of transactions into answers a tired manager gets at first glance?</p>
+        <p class="cs__quote">How do we turn thousands of transactions into answers a manager gets at first glance, at the end of an event night?</p>
         <ul class="cs__list">
           <li><strong>Lots of data, little hierarchy.</strong> In the previous version, every number had the same weight and loud colors competed for attention.</li>
           <li><strong>A dead-end dashboard.</strong> Managers saw a number and didn’t know where to dig deeper.</li>
@@ -90,8 +83,11 @@
     <section class="cs__section cs__section--wide" aria-labelledby="antes">
       <div class="cs__side"><span class="cs__num">03</span><h2 id="antes">Before and after</h2></div>
       <div class="cs__body wire">
-        <p>Drag to compare the previous dashboard with the redesign. What changed: revenue became a single block, already split by payment method; colors now follow the design system instead of one color per number; and the menu moved from the top to a sidebar shared by every module.</p>
+        <p>Before redesigning, I mapped what was blocking the reading. Each point below became a decision: revenue became one block already split by payment method; color now signals status only; and the menu moved to an always-visible sidebar.</p>
       </div>
+      <p class="ba-label">What wasn’t working in the previous version</p>
+      <div class="ba-notes wire"><figure><img src="../../../assets/img/portal/dash-antes.webp" alt="" width="1200" height="864" loading="lazy"><span class="pin" style="--x:6%;--y:11%">1</span><span class="pin" style="--x:31%;--y:58%">2</span><span class="pin" style="--x:80%;--y:55%">3</span><span class="pin" style="--x:91%;--y:75%">4</span><span class="pin" style="--x:50%;--y:92%">5</span></figure><ol><li><span><strong>Hidden navigation.</strong> Every module required opening the hamburger menu, and managers couldn’t see where they were.</span></li><li><span><strong>Everything with equal weight.</strong> Revenue, ticket and spend competed in loud colors, without saying which number matters first.</span></li><li><span><strong>Chart without a legend.</strong> The donut’s colors didn’t say what they stood for.</span></li><li><span><strong>Data hidden in a carousel.</strong> Some indicators sat on a second slide few people opened.</span></li><li><span><strong>Payment methods far from the total.</strong> To understand how people paid, you had to scroll to another block and add it up.</span></li></ol></div>
+      <p class="ba-label">Drag to compare with the redesign</p>
       <div class="ba wire" style="--pos:50%">
         <img class="ba__img" src="../../../assets/img/portal/dash-depois.webp" alt="After: redesigned dashboard, with revenue by payment method in a single block" width="1200" height="864" loading="lazy">
         <div class="ba__before"><img class="ba__img" src="../../../assets/img/portal/dash-antes.webp" alt="Before: previous dashboard, with many colored blocks of equal weight" width="1200" height="864" loading="lazy"></div>
@@ -102,7 +98,7 @@
     </section>
 
     <section class="cs__section" aria-labelledby="decisoes">
-      <div class="cs__side"><span class="cs__num">04</span><h2 id="decisoes">Decisions that made a difference</h2></div>
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="decisoes">The choices that made a difference</h2></div>
       <div class="cs__body">
         <article class="cs__decision cs__decision--web wire">
           <div class="cs__decision-text">
@@ -146,16 +142,12 @@
     <section class="cs__section" aria-labelledby="resultado">
       <div class="cs__side"><span class="cs__num">06</span><h2 id="resultado">Outcome</h2></div>
       <div class="cs__body wire">
-        <div class="cs__stats">
-          <div><strong>1</strong><span>shared template for all portal reports</span></div>
-          <div><strong>4</strong><span>inventory alert levels</span></div>
-          <div><strong>2</strong><span>versions of each screen: desktop and mobile</span></div>
-        </div>
+        <div class="cs__stats"><div><strong>1</strong><span>block for revenue and payment methods, down from 2 plus a carousel</span></div><div><strong>~5 min</strong><span>saved closing each night</span><small>estimate</small></div><div><strong>4</strong><span>inventory alert levels</span></div></div><p class="cs__estimate">How I got to ~5 minutes: when closing the night, managers check revenue, payment methods, open tabs and inventory. Before, each check meant opening a screen and hunting for the number; now all four answers are on the dashboard, with a shortcut to the detail.</p><p class="cs__estimate">Numbers marked as estimates come from my observation of the product and operations, not from formal measurement.</p>
       </div>
     </section>
 
     <section class="cs__section" aria-labelledby="aprendi">
-      <div class="cs__side"><span class="cs__num">07</span><h2 id="aprendi">What I take away</h2></div>
+      <div class="cs__side"><span class="cs__num">07</span><h2 id="aprendi">What I learned</h2></div>
       <div class="cs__body wire">
         <ul class="cs__list">
           <li><strong>A dashboard is an index, not a report.</strong> It should point to where to look, not show everything at once.</li>
@@ -166,18 +158,21 @@
     </section>
 
     <a class="cs__next wire" href="../design-system/" style="--accent:var(--c1)">
-      <span class="cs__label">Next case</span>
+      <span class="cs__label">Want to see another one?</span>
       <strong>One system, three platforms <span aria-hidden="true">→</span></strong>
     </a>
   </main>
 
   <footer id="contact" class="contact">
     <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
-    <ul class="contact__links wire">
-      <li><a href="mailto:contato@julianabarcelos.com.br">email</a></li>
-      <li><a href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a></li>
-    </ul>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copied!">copy</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/en/resume/">resume</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Ping me on WhatsApp and I’ll get back to you quickly, usually the same day.</p>
     <p class="contact__foot">© 2026 Juliana Barcelos</p>
   </footer>
 

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This portfolio, from draft to live · Juliana Barcelos</title>
+  <meta name="description" content="Case study: how I designed, tested and shipped this portfolio, with AI in the process and feedback from other designers.">
+  <link rel="alternate" hreflang="pt-BR" href="/cases/portfolio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c5)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/en/">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main"><a href="/en/#work" style="--accent:var(--c2)">work</a><a href="/en/#about" style="--accent:var(--c3)">about</a><a href="/en/resume/" style="--accent:var(--c1)">resume</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brazil · remote</span>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/cases/portfolio/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" aria-current="true" href="/en/cases/portfolio/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">get in touch</a>
+  </header>
+
+  <main class="cs">
+    <header class="cs__hero">
+      <h1 class="cs__title wire">This portfolio, <strong>from draft to live</strong></h1>
+      <dl class="cs__facts wire"><div><dt>My role</dt><dd>Design, content and shipping</dd></div><div><dt>Timeline</dt><dd>December 2026, in a few days</dd></div><div><dt>Built with</dt><dd>Plain HTML, CSS and JS · Claude · Cloudflare Pages</dd></div><div><dt>Languages</dt><dd>Portuguese and English</dd></div></dl>
+    </header>
+    <figure class="cs__cover cs__cover--web wire"><img src="../../../assets/img/pf/v3-hero.webp" alt="Current hero, with graph paper and “get in touch” in the menu" width="1440" height="900"></figure>
+    <section class="cs__tldr wire"><h2 class="cs__label">In short</h2><ul><li><strong>The problem:</strong> my old portfolio had four cards with no case studies behind them and a headline that didn’t say what I do.</li><li><strong>What I did:</strong> rebuilt it from scratch with AI as a tool, showed it to other designers and changed what they pointed out.</li><li><strong>What changed:</strong> five full case studies, a bilingual site, a confidential case behind a real password and a one-click way to reach me.</li></ul></section>
+    <section class="cs__section"><div class="cs__side"><span class="cs__num">01</span><h2>Starting point</h2></div><div class="cs__body wire"><p>Before designing, I gathered portfolios I admire and noted what drew me to each: the work shows up right away and every project is explained in a few lines.</p><p>I also noted what I didn’t want: sites where you have to interact with something to discover the rest. The people hiring me aren’t always designers, and they shouldn’t have to decode the page.</p></div></section><section class="cs__section"><div class="cs__side"><span class="cs__num">02</span><h2>The choices that made a difference</h2></div><div class="cs__body"><article class="cs__decision cs__decision--text wire"><div class="cs__decision-text"><h3>The site as a workbench</h3><p>Rulers that follow the mouse, colored guides and boxes that draw themselves before the content. It shows how I think (structure, spacing, systems) without asking anyone to understand design.</p></div></article><article class="cs__decision cs__decision--text wire"><div class="cs__decision-text"><h3>A headline that rewrites itself</h3><p>The headline went through about six versions. It started as “the fine line between technique and feeling”, went through endings that were too specific, like “survive the bar rush”, and landed on endings that fit any product, each pointing to a case.</p></div></article><article class="cs__decision cs__decision--text wire"><div class="cs__decision-text"><h3>A kitty inspired by mine</h3><p>She sleeps in the corner, wakes up when the mouse passes, follows the cursor slowly and meows when clicked. It took four versions to get the black line and the right size so she doesn’t steal the show.</p></div></article><article class="cs__decision cs__decision--text wire"><div class="cs__decision-text"><h3>A real password for the confidential case</h3><p>A JavaScript-only password lives in the page source, so protection runs on the server. After feedback, the case moved to the end of the list and the password screen became an invitation to message me on WhatsApp.</p></div></article></div></section><section class="cs__section cs__section--wide"><div class="cs__side"><span class="cs__num">03</span><h2>What other designers pointed out</h2></div>
+      <div class="cs__body wire"><p>I showed the first version to a group of designers. Within half an hour there were dozens of comments, and almost all of them became changes:</p><ul class="cs__list" style="margin-top:18px"><li><strong>Empty hero and competing buttons.</strong> The two buttons went away, the graph paper came in and “get in touch” moved to the menu.</li><li><strong>Cards with too much information.</strong> Now just title, description and tags, with more screens from each case and a Figma-style selection on hover.</li><li><strong>Contact hard to copy.</strong> The email is written out with a copy button, and WhatsApp is one click away.</li><li><strong>Password case right at the start.</strong> It moved to the end, so nobody assumes every case needs a password.</li><li><strong>Before and after without explanation.</strong> The old dashboard got markers pointing at each problem before the comparison.</li><li><strong>Results without numbers.</strong> Estimates came in, always labeled as estimates and with the math explained.</li></ul></div>
+      <p class="ba-label">Drag to compare the first version with the current one</p>
+      <div class="ba wire" style="--pos:50%;aspect-ratio:1440/900;max-width:1100px">
+        <img class="ba__img" src="../../../assets/img/pf/v3-hero.webp" alt="Current hero, with graph paper and “get in touch” in the menu" loading="lazy">
+        <div class="ba__before"><img class="ba__img" src="../../../assets/img/pf/v1-hero.webp" alt="First version of the hero, with buttons and supporting text" loading="lazy"></div>
+        <span class="ba__tag ba__tag--l">before</span><span class="ba__tag ba__tag--r">after</span>
+        <span class="ba__handle" aria-hidden="true"></span>
+        <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare the first version with the current one">
+      </div>
+      <div class="ba wire" style="--pos:50%;aspect-ratio:1440/900;max-width:1100px;margin-top:24px">
+        <img class="ba__img" src="../../../assets/img/pf/v3-cards.webp" alt="Current cards, with just title, description and tags" loading="lazy">
+        <div class="ba__before"><img class="ba__img" src="../../../assets/img/pf/v1-cards.webp" alt="First version of the cards, with number, button and frame" loading="lazy"></div>
+        <span class="ba__tag ba__tag--l">before</span><span class="ba__tag ba__tag--r">after</span>
+        <span class="ba__handle" aria-hidden="true"></span>
+        <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare the first version with the current one">
+      </div></section><section class="cs__section"><div class="cs__side"><span class="cs__num">04</span><h2>How I used AI</h2></div><div class="cs__body wire"><p>The direction was mine from start to finish: I chose the references, defined the concept of the site as a workbench, created the kitty based on my own cat, decided the order of the cases and ran the feedback round with other designers.</p><p>I used Claude as a tool to move faster: research, copy variations and code. Every suggestion went through my filter, and anything that felt generic or “AI-made” I cut or redid.</p></div></section><section class="cs__section"><div class="cs__side"><span class="cs__num">05</span><h2>What I learned</h2></div><div class="cs__body wire"><ul class="cs__list"><li><strong>Early feedback is gold.</strong> One round with other designers changed the site more than days of tweaking alone.</li><li><strong>Writing is design too.</strong> Half of the changes were copy, not layout.</li><li><strong>AI speeds things up; taste is mine.</strong> It hands you ten options in seconds; picking the right one is a designer’s job.</li></ul></div></section>
+    <a class="cs__next wire" href="../operacao-eventos/" style="--accent:var(--c2)">
+      <span class="cs__label">Want to see another one?</span>
+      <strong>From kiosk to POS, no lines <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copied!">copy</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/en/resume/">resume</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Ping me on WhatsApp and I’ll get back to you quickly, usually the same day.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../../../js/main.js" defer></script>
+</body>
+</html>

@@ -51,7 +51,8 @@
       word.classList.add('is-in');
     }, 320);
   };
-  const tick = () => { if (locked) return; idx = (idx + 1) % phrases.length; setPhrase(phrases[idx], colors[idx]); };
+  let paused = false;
+  const tick = () => { if (locked || paused) return; idx = (idx + 1) % phrases.length; setPhrase(phrases[idx], colors[idx]); };
   if (word) {
     if (reduce) { setPhrase(phrases[phrases.length - 1], colors[colors.length - 1]); }
     else { word.style.setProperty('--rot-c', colors[0]); timer = setInterval(tick, 3800); }
@@ -224,4 +225,103 @@
     dlg.querySelector('.game__again').addEventListener('click', reset);
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   }
+
+  /* ---------- Copiar e-mail ---------- */
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy); }
+      catch (_) { const r = document.createRange(); r.selectNodeContents(btn.previousElementSibling); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand('copy'); }
+      btn.textContent = btn.dataset.done; btn.classList.add('is-done');
+      setTimeout(() => { btn.textContent = label; btn.classList.remove('is-done'); }, 2000);
+    });
+  });
+  /* ---------- Quadriculado do topo reage ao mouse ---------- */
+  const heroGrid = document.querySelector('.hero');
+  if (heroGrid && matchMedia('(hover: hover)').matches && !reduce) {
+    heroGrid.addEventListener('pointermove', (e) => {
+      const r = heroGrid.getBoundingClientRect();
+      heroGrid.style.setProperty('--hx', (e.clientX - r.left) + 'px');
+      heroGrid.style.setProperty('--hy', (e.clientY - r.top) + 'px');
+      heroGrid.classList.add('is-hover');
+    });
+    heroGrid.addEventListener('pointerleave', () => heroGrid.classList.remove('is-hover'));
+  }
+  /* ---------- Galeria: imagens clicáveis nos cases ---------- */
+  const zoomImgs = [...document.querySelectorAll('.cs .cs__cover img, .cs .cs__shots img, .cs .cs__states img, .cs .cs__flow img, .cs .cs__wide img, .cs .ba-notes img')];
+  if (zoomImgs.length) {
+    const en = root.lang.startsWith('en');
+    const lb = document.createElement('dialog');
+    lb.className = 'lightbox';
+    lb.setAttribute('aria-label', en ? 'Image gallery' : 'Galeria de imagens');
+    lb.innerHTML = `<div class="lightbox__stage"><img class="lightbox__img" alt=""></div>
+      <button class="lightbox__btn lightbox__close" type="button" aria-label="${en ? 'Close' : 'Fechar'}">×</button>
+      <button class="lightbox__btn lightbox__prev" type="button" aria-label="${en ? 'Previous image' : 'Imagem anterior'}">‹</button>
+      <button class="lightbox__btn lightbox__next" type="button" aria-label="${en ? 'Next image' : 'Próxima imagem'}">›</button>
+      <div class="lightbox__thumbs" role="tablist" aria-label="${en ? 'All images' : 'Todas as imagens'}"></div>`;
+    document.body.appendChild(lb);
+    const big = lb.querySelector('.lightbox__img'), thumbs = lb.querySelector('.lightbox__thumbs');
+    zoomImgs.forEach((im, i) => {
+      const t = document.createElement('button');
+      t.type = 'button'; t.className = 'lightbox__thumb'; t.setAttribute('role', 'tab');
+      t.setAttribute('aria-label', (en ? 'Image ' : 'Imagem ') + (i + 1) + (im.alt ? ': ' + im.alt : ''));
+      t.innerHTML = `<img src="${im.currentSrc || im.src}" alt="" loading="lazy">`;
+      t.addEventListener('click', () => showImg(i));
+      thumbs.appendChild(t);
+    });
+    let cur = 0;
+    const showImg = (i) => {
+      cur = (i + zoomImgs.length) % zoomImgs.length;
+      const im = zoomImgs[cur];
+      big.src = im.currentSrc || im.src; big.alt = im.alt || '';
+      big.classList.toggle('is-tall', (im.naturalHeight / im.naturalWidth) > 2);
+      [...thumbs.children].forEach((t, k) => { t.classList.toggle('is-active', k === cur); t.setAttribute('aria-selected', k === cur); });
+      thumbs.children[cur].scrollIntoView({ block: 'nearest', inline: 'center' });
+      lb.querySelector('.lightbox__stage').scrollTop = 0;
+    };
+    const openAt = (i) => { if (!lb.open) lb.showModal(); showImg(i); };
+    // Capa que alterna telas: abre na tela que está aparecendo agora
+    const reel = document.querySelector('.cs .reel');
+    const reelImgs = reel ? [...reel.querySelectorAll('img')] : [];
+    const visibleReel = () => {
+      let best = 0, bestOp = -1;
+      reelImgs.forEach((im, k) => { const o = parseFloat(getComputedStyle(im).opacity); if (o > bestOp) { bestOp = o; best = k; } });
+      return zoomImgs.indexOf(reelImgs[best]);
+    };
+    if (reel) {
+      const fig = reel.closest('figure');
+      fig.classList.add('zoomable'); fig.tabIndex = 0; fig.setAttribute('role', 'button');
+      fig.setAttribute('aria-label', en ? 'Open the gallery' : 'Abrir a galeria');
+      fig.addEventListener('click', () => openAt(visibleReel()));
+      fig.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openAt(visibleReel()); } });
+    }
+    zoomImgs.forEach((im, i) => {
+      if (reelImgs.includes(im)) return;
+      im.classList.add('zoomable'); im.tabIndex = 0; im.setAttribute('role', 'button');
+      if (!im.getAttribute('aria-label')) im.setAttribute('aria-label', (en ? 'Enlarge image' : 'Ampliar imagem') + (im.alt ? ': ' + im.alt : ''));
+      im.addEventListener('click', () => openAt(i));
+      im.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openAt(i); } });
+    });
+    lb.querySelector('.lightbox__close').addEventListener('click', () => lb.close());
+    lb.querySelector('.lightbox__prev').addEventListener('click', () => showImg(cur - 1));
+    lb.querySelector('.lightbox__next').addEventListener('click', () => showImg(cur + 1));
+    lb.addEventListener('click', (e) => { if (e.target === lb || e.target.classList.contains('lightbox__stage')) lb.close(); });
+    lb.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') showImg(cur - 1); if (e.key === 'ArrowRight') showImg(cur + 1); });
+  }
+  /* ---------- Pausar animações (WCAG 2.2.2) ---------- */
+  const togglePause = (btn, onPause) => {
+    btn.addEventListener('keydown', (e) => e.stopPropagation());
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on);
+      btn.querySelector('.anim-pause__txt').textContent = on ? btn.dataset.off : btn.dataset.on;
+      btn.querySelector('[aria-hidden]').textContent = on ? '▶' : '❚❚';
+      onPause(on);
+    });
+  };
+  const rp = document.getElementById('rot-pause');
+  if (rp) togglePause(rp, (on) => { paused = on; });
+  const reelBtn = document.getElementById('reel-pause');
+  if (reelBtn) togglePause(reelBtn, (on) => reelBtn.closest('figure').classList.toggle('is-paused', on));
 })();

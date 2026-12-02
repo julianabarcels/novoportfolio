@@ -26,39 +26,34 @@
   </div>
 
   <header class="nav">
-    <a class="nav__brand" href="/" aria-label="Juliana Barcelos, início">
+    <a class="nav__brand" href="/">
       <span class="nav__name">juliana barcelos</span>
       <span class="nav__role">ux/ui &amp; product designer</span>
     </a>
-    <nav class="nav__menu" aria-label="Principal">
-      <a href="#trabalhos" style="--accent:var(--c2)">trabalhos</a>
-      <a href="#sobre" style="--accent:var(--c3)">sobre</a>
-      <a href="#contato" style="--accent:var(--c1)">contato</a>
-    </nav>
+    <nav class="nav__menu" aria-label="Principal"><a href="#trabalhos" style="--accent:var(--c2)">trabalhos</a><a href="#sobre" style="--accent:var(--c3)">sobre</a><a href="/curriculo/" style="--accent:var(--c1)">currículo</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brasil · remoto</span>
     <div class="lang" role="group" aria-label="Idioma">
-      <a class="lang__opt is-active" href="/" hreflang="pt-BR" aria-current="true">PT</a>
+      <a class="lang__opt is-active" aria-current="true" href="/" hreflang="pt-BR">PT</a>
       <a class="lang__opt" href="/en/" hreflang="en">EN</a>
     </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener">fale comigo</a>
   </header>
 
   <main>
     <section class="hero">
+      <p class="hero__kicker wire">Oi, eu sou a Juliana · 8 anos entre marca e produto</p>
       <h1 class="hero__title wire">
         Desenho interfaces que
         <span class="rotator" aria-live="polite">
           <span class="rotator__word" data-rotator><span class="u-line">simplificam o complexo</span></span>
         </span>
       </h1>
-      <p class="hero__sub wire">Designer há 8 anos entre marca e produto · produtos B2B, SaaS e sites · Brasil, remoto</p>
-      <div class="hero__cta wire">
-        <a class="btn btn--primary" href="#trabalhos">ver trabalhos</a>
-        <a class="btn" href="#contato">falar comigo</a>
-      </div>
+      <button class="anim-pause" type="button" data-pause id="rot-pause" aria-pressed="false" data-on="Pausar animação" data-off="Retomar animação"><span aria-hidden="true">❚❚</span><span class="anim-pause__txt">Pausar animação</span></button>
 
       <!-- Gatinha inspirada na gata da Juliana: só no topo -->
       <div class="cat is-sleeping" role="button" tabindex="0" aria-label="Gatinha dormindo: passe o mouse para acordar, clique para ela miar">
-        <span class="cat__bubble" aria-hidden="true">miau!</span>
-        <span class="cat__zzz" aria-hidden="true">z<i>z</i><i>z</i></span>
+        <span class="cat__bubble" aria-hidden="true" data-say="miau!"></span>
+        <span class="cat__zzz" aria-hidden="true"></span>
         <svg viewBox="0 0 120 92" width="96" height="74" aria-hidden="true">
           <defs>
             <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
@@ -116,93 +111,61 @@
     </section>
 
     <section id="trabalhos" class="work">
-      <div class="section-head wire">
-        <span class="section-head__n">01</span>
-        <h2>Trabalhos</h2>
-      </div>
-
+      <h2 class="sr-only">Trabalhos</h2>
       <div class="cases">
-        <!-- CASE 1 -->
-        <a class="case wire" href="cases/operacao-eventos/" data-phrase="aguentam a correria do dia a dia" style="--accent:var(--c2)">
-          <div class="case__media case__media--duo">
-            <img src="assets/img/totem-cardapio.webp" alt="Totem de autoatendimento: cardápio com fotos dos produtos" loading="lazy" width="619" height="1100">
-            <img src="assets/img/pos-historico.webp" alt="Maquininha POS: histórico da comanda" loading="lazy" width="619" height="1100">
-          </div>
-          <div class="case__body">
-            <div class="case__meta"><span class="case__n">01</span><span class="case__eyebrow">Dex · POS e totem</span></div>
-            <h3>Operação de eventos, do totem à maquininha</h3>
-            <p>Única designer da empresa, criei do zero o autoatendimento e o caixa usados em eventos lotados, bares e restaurantes, onde cada segundo na fila conta.</p>
-            <ul class="case__tags"><li>POS</li><li>Totem</li><li>criado do zero</li><li>com senha</li></ul>
-            <span class="case__more">ver case <span aria-hidden="true">→</span></span>
-          </div>
-        </a>
-
-        <!-- CASE 2 -->
         <a class="case wire" href="cases/portal-gestao/" data-phrase="transformam dados em decisões" style="--accent:var(--c3)">
-          <div class="case__media">
-            <img src="assets/img/portal-eventos.webp" alt="Portal de gestão: visão de eventos com indicadores de faturamento" loading="lazy" width="1189" height="1400">
-          </div>
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="assets/img/portal/dash-novo-completo.webp" alt="" loading="lazy"><img src="assets/img/portal/estoque.webp" alt="" loading="lazy"><img src="assets/img/portal/carteira.webp" alt="" loading="lazy"></div></div>
           <div class="case__body">
-            <div class="case__meta"><span class="case__n">02</span><span class="case__eyebrow">Dex · portal web</span></div>
             <h3>Portal de gestão para quem fecha o caixa</h3>
-            <p>Dashboards, estoque e relatórios que transformam milhares de transações em respostas rápidas para o gestor.</p>
-            <ul class="case__tags"><li>Web</li><li>Dashboards</li></ul>
-            <span class="case__more">ver case <span aria-hidden="true">→</span></span>
+            <p>O gestor fechava a noite caçando número em várias telas. Redesenhei o portal para as respostas aparecerem de primeira.</p>
+            <ul class="case__tags"><li>Web</li><li>Dashboards</li><li>Antes e depois</li></ul>
           </div>
         </a>
-
-        <!-- CASE 3 -->
         <a class="case wire" href="cases/design-system/" data-phrase="crescem sem virar bagunça" style="--accent:var(--c1)">
-          <div class="case__media case__media--trio">
-            <img src="assets/img/totem-status-ok.webp" alt="Estado de sucesso: cartão lido" loading="lazy" width="507" height="900">
-            <img src="assets/img/totem-status-atencao.webp" alt="Estado de atenção" loading="lazy" width="507" height="900">
-            <img src="assets/img/totem-status-erro.webp" alt="Estado de erro: cartão bloqueado" loading="lazy" width="507" height="900">
-          </div>
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--mix"><img src="assets/img/ds/icones.webp" alt="" loading="lazy"><img src="assets/img/ds/grafico-2.webp" alt="" loading="lazy"><img src="assets/img/op/totem-ok.webp" alt="" loading="lazy"></div></div>
           <div class="case__body">
-            <div class="case__meta"><span class="case__n">03</span><span class="case__eyebrow">Dex · design system</span></div>
             <h3>Um sistema, três plataformas</h3>
-            <p>A mesma linguagem de cor, estado e componente no totem, na maquininha e no portal.</p>
-            <ul class="case__tags"><li>Design System</li></ul>
-            <span class="case__more">ver case <span aria-hidden="true">→</span></span>
+            <p>Três produtos crescendo juntos e uma designer só. A saída foi um sistema que fala a mesma língua em todas as telas.</p>
+            <ul class="case__tags"><li>Design System</li><li>Multiplataforma</li></ul>
           </div>
         </a>
-
-        <!-- CASE 4 -->
         <a class="case wire" href="cases/auditorias-ux/" data-phrase="funcionam para todo mundo" style="--accent:var(--c4)">
-          <div class="case__media">
-            <img src="assets/img/qg/marketplace.webp" alt="Site da QuantGenie: seção com os cards de quem cria e de quem assina estratégias" loading="lazy" width="1280" height="1093">
-          </div>
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="assets/img/qg/card.webp" alt="" loading="lazy"><img src="assets/img/qg/marketplace.webp" alt="" loading="lazy"><img src="assets/img/qg/pricing.webp" alt="" loading="lazy"></div></div>
           <div class="case__body">
-            <div class="case__meta"><span class="case__n">04</span><span class="case__eyebrow">Apollo Growth · QuantGenie</span></div>
             <h3>Um produto financeiro, explicado para quem desconfia</h3>
-            <p>Site de uma plataforma de investimentos automatizados, com revisão de acessibilidade feita com IA ainda no Figma.</p>
+            <p>Quem investe chega desconfiado. Desenhei um site que mostra antes de pedir, com a IA me ajudando a revisar a acessibilidade.</p>
             <ul class="case__tags"><li>Site</li><li>Acessibilidade</li><li>IA no processo</li></ul>
-            <span class="case__more">ver case <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="case wire" href="cases/portfolio/" data-phrase="dão gosto de usar" style="--accent:var(--c5)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="assets/img/pf/v1-hero.webp" alt="" loading="lazy"><img src="assets/img/pf/v3-cards.webp" alt="" loading="lazy"><img src="assets/img/pf/v3-hero.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>Este portfólio, do rascunho ao ar</h3>
+            <p>Referências, versões, feedback de outros designers e muitas gatinhas: como este site foi feito.</p>
+            <ul class="case__tags"><li>Processo</li><li>IA no processo</li><li>Código</li></ul>
+          </div>
+        </a>
+        <a class="case wire" href="cases/operacao-eventos/" data-phrase="aguentam a correria do dia a dia" style="--accent:var(--c2)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--phone"><img src="assets/img/op/totem-cardapio.webp" alt="" loading="lazy"><img src="assets/img/op/pos-historico.webp" alt="" loading="lazy"><img src="assets/img/op/totem-recarga.webp" alt="" loading="lazy"><img src="assets/img/op/pos-pagamento-multiplo.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>Do totem à maquininha, sem fila</h3>
+            <p>Evento lotado, fila andando e garçom com uma mão livre. Criei do zero o totem e a maquininha para dar conta desse caos.</p>
+            <ul class="case__tags"><li>POS</li><li>Totem</li><li>Criado do zero</li><li class="is-lock"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>com senha</li></ul>
           </div>
         </a>
       </div>
     </section>
 
     <section id="sobre" class="about">
-      <div class="section-head wire">
-        <span class="section-head__n">02</span>
-        <h2>Sobre</h2>
-      </div>
+      <h2 class="sr-only">Sobre</h2>
       <div class="about__grid">
         <div class="about__photo wire">
           <div class="about__frame"><img src="assets/img/juliana.webp" alt="Juliana Barcelos sorrindo, com o rosto apoiado na mão" width="800" height="1000" loading="lazy"></div>
         </div>
         <div class="about__text">
-          <p class="about__lead wire">Comecei no design gráfico em 2018 e cheguei ao produto pelo caminho do detalhe. Hoje desenho <mark style="--accent:var(--c2)">sistemas complexos e sites</mark> com o mesmo cuidado de quem fecha um arquivo para gráfica.</p>
-          <ol class="timeline wire">
-            <li style="--accent:var(--c4)"><span class="timeline__year">2018</span><strong>Design gráfico</strong><small>Publicidade e editorial</small></li>
-            <li style="--accent:var(--c2)"><span class="timeline__year">2023</span><strong>Dex</strong><small>Única designer, 4 produtos do zero</small></li>
-            <li style="--accent:var(--c3)"><span class="timeline__year">agora</span><strong>Apollo Growth</strong><small>UX/UI, auditorias e sites</small></li>
-            <li style="--accent:var(--c1)"><span class="timeline__year">estudando</span><strong>UEMG</strong><small>Design de Produto</small></li>
-          </ol>
-          <ul class="tools wire" aria-label="Ferramentas">
-            <li>Figma</li><li>FigJam</li><li>Framer</li><li>HTML e CSS</li><li>Design systems</li><li>Acessibilidade</li><li>Contagem, MG · remoto</li>
-          </ul>
+          <p class="about__lead wire">Comecei no design gráfico em 2018, fechando arquivo para gráfica, e cheguei ao produto pelo caminho do detalhe. Hoje desenho <mark style="--accent:var(--c2)">sistemas complexos e sites</mark> com o mesmo cuidado. Fora do Figma, divido a mesa com uma gata branca, a inspiração da que dorme lá no topo.</p>
+          <ol class="timeline wire"><li style="--accent:var(--c3)"><span class="timeline__year">agora</span><strong>Apollo Growth</strong><small>UX/UI, sites e acessibilidade</small></li><li style="--accent:var(--c1)"><span class="timeline__year">estudando</span><strong>UEMG</strong><small>Design de Produto</small></li><li style="--accent:var(--c2)"><span class="timeline__year">2023 – 2026</span><strong>Dex</strong><small>Única designer, 4 produtos do zero</small></li><li style="--accent:var(--c4)"><span class="timeline__year">2018 – 2023</span><strong>Design gráfico</strong><small>Publicidade e editorial</small></li></ol>
+          <ul class="tools wire" aria-label="Ferramentas"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 2h4v6H8a3 3 0 0 1 0-6z"/><path fill="#ff7262" d="M12 2h4a3 3 0 0 1 0 6h-4z"/><path fill="#a259ff" d="M8 8h4v6H8a3 3 0 0 1 0-6z"/><circle fill="#1abcfe" cx="15" cy="11" r="3"/><path fill="#0acf83" d="M8 14h4v3a3 3 0 1 1-4-3z"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="4" fill="#fa0f00"/><path d="M8.2 17l3.3-10h1l3.3 10h-2l-.8-2.6h-2.1L10.2 17z" fill="#fff"/></svg>Pacote Adobe</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="#ffd02f"/><path d="M15.5 6h-2.2l1.9 3.3L11 6H8.8l2 3.6L6.6 6H4.4l3.2 6-3.2 6h2.2l4.2-7.3L8.8 18H11l4.2-7.3L13.3 18h2.2l4-12z" fill="#050038" transform="scale(.82) translate(2.6 2.6)"/></svg>Miro</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0078d4" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 18V12M9 18V6M14 18v-8M19 18V9"/></svg>Microsoft Clarity</li><li><svg viewBox="0 0 24 24" fill="#d97757" aria-hidden="true"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Claude e IA generativa</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#e8743b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>HTML e CSS</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#4f9a76" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="3.5"/><rect x="3" y="14" width="7" height="7" rx="3.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Design systems</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#8fa8e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4l-3 6M12 14l3 6"/></svg>Acessibilidade</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Contagem, MG · remoto</li></ul>
         </div>
       </div>
     </section>
@@ -235,12 +198,15 @@
   </main>
 
   <footer id="contato" class="contact">
-    <p class="contact__big wire">Vamos <span class="u" style="--accent:var(--c2)">conversar</span>?</p>
-    <ul class="contact__links wire">
-      <li><a href="mailto:contato@julianabarcelos.com.br">e-mail</a></li>
-      <li><a href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a></li>
-    </ul>
+    <p class="contact__big wire">Bora <span class="u" style="--accent:var(--c2)">conversar?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copiado!">copiar</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/curriculo/">currículo</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Me chama no WhatsApp que eu respondo rapidinho, normalmente no mesmo dia.</p>
     <p class="contact__foot">© 2026 Juliana Barcelos</p>
   </footer>
 
