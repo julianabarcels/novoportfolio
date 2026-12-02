@@ -139,3 +139,9 @@ mark.todo{background:#fff1b8;color:var(--ink);padding:1px 4px;border-radius:4px;
 @media (max-width:900px){.findings{grid-template-columns:1fr}}
 .findings + .cs__body{grid-column:2}
 @media (max-width:900px){.findings + .cs__body{grid-column:auto}}
+
+/* Celular: a ficha do projeto ocupa a largura toda (antes forçava uma 2ª coluna e vazava da tela) */
+@media (max-width:900px){
+  .cs__hero>.cs__facts{grid-column:1/-1;grid-row:auto}
+  .cs__facts dd{overflow-wrap:anywhere}
+}
