@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One system, three platforms · Juliana Barcelos</title>
+  <meta name="description" content="Case study: Dex’s design system, shared across kiosk, POS and web portal.">
+  <link rel="alternate" hreflang="pt-BR" href="/cases/design-system/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c1)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/en/" aria-label="Juliana Barcelos, home">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main"><a href="/en/#work" style="--accent:var(--c2)">work</a><a href="/en/#about" style="--accent:var(--c3)">about</a><a href="/en/resume/" style="--accent:var(--c1)">resume</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brazil · remote</span>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/cases/design-system/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" aria-current="true" href="/en/cases/design-system/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">get in touch</a>
+  </header>
+
+  <main class="cs">
+    <header class="cs__hero">
+      <h1 class="cs__title wire">One system, <strong>three platforms</strong></h1>
+      <dl class="cs__facts wire">
+        <div><dt>My role</dt><dd>Creating and maintaining the design system</dd></div>
+        <div><dt>Timeline</dt><dd>2023 – 2026</dd></div>
+        <div><dt>Covers</dt><dd>Kiosk · POS terminal · web and mobile portal</dd></div>
+        <div><dt>Tool</dt><dd>Figma: components, variants and library</dd></div>
+      </dl>
+    </header>
+
+    <figure class="cs__cover cs__cover--web wire"><img src="../../../assets/img/ds/icones.webp" alt="Dex icon library in gray line style: card, cash, wallet, location, reports, kiosk and more" width="1440" height="696"></figure>
+
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">In short</h2>
+      <ul>
+        <li><strong>The problem:</strong> three products growing at once, with a single designer, tend to become three different products.</li>
+        <li><strong>What I did:</strong> I defined a shared foundation of colors, type, icons, states and components, adapted to each screen size.</li>
+        <li><strong>What changed:</strong> new screens now start from ready-made pieces, with the same language across all three channels.</li>
+      </ul>
+    </section>
+
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Context</h2></div>
+      <div class="cs__body wire">
+        <p>Dex had three fronts at once: the self-service kiosk, the waiter’s POS and the management portal. As the only designer, I couldn’t hand-draw every screen forever. The design system was born as a practical need: gaining speed without losing consistency.</p>
+      </div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="decisoes">The choices that made a difference</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>One state language for everything</h3>
+            <p>Green for success, orange for warning, red for error and navy for information. The same logic applies to a card read at the kiosk, a payment on the POS and a stock alert in the portal. Learn it in one channel and you understand the others.</p>
+          </div>
+          <div class="cs__shots cs__shots--1"><img src="../../../assets/img/op/totem-ok.webp" alt="Success state on the kiosk" width="507" height="900" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Custom icons, one stroke</h3>
+            <p>I created an icon library with the same stroke weight and rounded corners, covering the business vocabulary: token, tab, cashless card, wallet, location, kiosk. They work from the POS buttons to the portal menu.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../../assets/img/ds/icones.webp" alt="Icon library" width="1440" height="696" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Components with state variants</h3>
+            <p>Each component is born with the variations the product needs. In the revenue chart, for example, the legend works as a filter: pick one series and the other fades into the background, without leaving the screen.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../../assets/img/ds/grafico-2.webp" alt="Revenue chart with one series highlighted and the other faded" width="992" height="340" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text">
+            <h3>Lists that grow without breaking</h3>
+            <p>Long lists, like active kiosks, show the first items and load the rest on demand, with status tags and actions always in the same place.</p>
+          </div>
+          <div class="cs__shots cs__shots--web cs__shots--fit"><img src="../../../assets/img/ds/lista.webp" alt="List of kiosks with active status and a see more button" width="1030" height="341" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="canais">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="canais">The same piece in three sizes</h2></div>
+      <div class="cs__body wire"><p>The same add-on selection pattern, adapted to the portal, the kiosk and the POS: same hierarchy, same quantity controls and the same way of showing the subtotal.</p></div>
+      <ol class="cs__flow wire">
+        <li><span class="cs__flow-step">web portal</span><img src="../../../assets/img/op/portal-cadastro-produto.webp" alt="Product setup in the portal" width="1300" height="1233" loading="lazy"><p>Desktop, with more room to configure.</p></li>
+        <li><span class="cs__flow-step">kiosk 1080×1920</span><img src="../../../assets/img/op/totem-acrescimos.webp" alt="Add-ons on the kiosk" width="507" height="900" loading="lazy"><p>Large touch targets and product photo.</p></li>
+        <li><span class="cs__flow-step">POS</span><img src="../../../assets/img/op/pos-acrescimos.webp" alt="Add-ons on the POS" width="507" height="900" loading="lazy"><p>Compact, for one hand.</p></li>
+      </ol>
+    </section>
+
+    <section class="cs__section" aria-labelledby="resultado">
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="resultado">Outcome</h2></div>
+      <div class="cs__body wire">
+        <div class="cs__stats">
+          <div><strong>3</strong><span>platforms sharing the same foundation</span></div>
+          <div><strong>100+</strong><span>custom icons in the library</span></div>
+          <div><strong>~30%</strong><span>less time to build a new screen</span><small>estimate</small></div>
+        </div>
+        <p class="cs__estimate">How I got to ~30%: new screens started from ready-made components with states already designed, instead of starting from scratch and redrawing success, warning and error each time.</p><p class="cs__estimate">Numbers marked as estimates come from my observation of the product and operations, not from formal measurement.</p>
+      </div>
+    </section>
+
+    <a class="cs__next wire" href="../auditorias-ux/" style="--accent:var(--c4)">
+      <span class="cs__label">Want to see another one?</span>
+      <strong>A financial product, explained for skeptics <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copied!">copy</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/en/resume/">resume</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Ping me on WhatsApp and I’ll get back to you quickly, usually the same day.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../../../js/main.js" defer></script>
+</body>
+</html>
