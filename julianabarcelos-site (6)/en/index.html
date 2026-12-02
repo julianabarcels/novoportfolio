@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juliana Barcelos · UX/UI &amp; Product Designer</title>
+  <meta name="description" content="Juliana Barcelos, UX/UI and product designer. B2B products, SaaS and websites.">
+  <link rel="alternate" hreflang="pt-BR" href="/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <!-- Réguas estilo Figma: acompanham o mouse (só desktop) -->
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <!-- Guias coloridas de fundo -->
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/en/">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main"><a href="#work" style="--accent:var(--c2)">work</a><a href="#about" style="--accent:var(--c3)">about</a><a href="/en/resume/" style="--accent:var(--c1)">resume</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brazil · remote</span>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" aria-current="true" href="/en/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">get in touch</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__kicker wire">Hi, I’m Juliana · 8 years across brand and product</p>
+      <h1 class="hero__title wire">
+        I design interfaces that
+        <span class="rotator" aria-live="polite">
+          <span class="rotator__word" data-rotator><span class="u-line">make complex things simple</span></span>
+        </span>
+      </h1>
+      <button class="anim-pause" type="button" data-pause id="rot-pause" aria-pressed="false" data-on="Pause animation" data-off="Play animation"><span aria-hidden="true">❚❚</span><span class="anim-pause__txt">Pause animation</span></button>
+
+      <!-- Gatinha inspirada na gata da Juliana: só no topo -->
+      <div class="cat is-sleeping" role="button" tabindex="0" aria-label="Sleeping kitty: hover to wake her up, click to make her meow">
+        <span class="cat__bubble" aria-hidden="true" data-say="meow!"></span>
+        <span class="cat__zzz" aria-hidden="true"></span>
+        <svg viewBox="0 0 120 92" width="96" height="74" aria-hidden="true">
+          <defs>
+            <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+              <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="w"/>
+              <feDisplacementMap in="SourceGraphic" in2="w" scale="2.4"/>
+            </filter>
+          </defs>
+          <ellipse class="cat__shadow" cx="60" cy="87" rx="36" ry="3"/>
+          <g filter="url(#ink)">
+            <!-- andando -->
+            <g class="pose pose--walk">
+              <g class="cat__tailwrap"><path class="tube-o" d="M36 52 C 22 48, 16 32, 22 20 C 25 14, 31 13, 32 18"/><path class="tube-i" d="M36 52 C 22 48, 16 32, 22 20 C 25 14, 31 13, 32 18"/></g>
+              <path class="cat__fill walk-a" d="M34 50 C 34 40, 50 36, 68 37 C 80 38, 88 42, 88 50 C 88 56, 87 60, 86 64 L 91 80 C 91 83.5, 86 83.5, 86 80 L 81 66 C 79 66.5, 77 66.5, 75 66 L 72 80 C 72 83.5, 67 83.5, 67 80 L 70 65 C 63 66, 56 66, 51 65 L 55 80 C 55 83.5, 50 83.5, 50 80 L 45.5 65 C 44 64.5, 42.5 64, 41 63 L 36 79 C 36 82.5, 31 82.5, 31 79 L 35 60 C 34 57, 34 54, 34 50 Z"/>
+              <path class="cat__fill walk-b" d="M34 50 C 34 40, 50 36, 68 37 C 80 38, 88 42, 88 50 C 88 56, 87 60, 86 64 L 83 80 C 83 83.5, 78 83.5, 78 80 L 81 66 C 79 66.5, 77 66.5, 75 66 L 80 80 C 80 83.5, 75 83.5, 75 80 L 70 65 C 63 66, 56 66, 51 65 L 47 80 C 47 83.5, 42 83.5, 42 80 L 45.5 65 C 44 64.5, 42.5 64, 41 63 L 44 79 C 44 82.5, 39 82.5, 39 79 L 35 60 C 34 57, 34 54, 34 50 Z"/>
+              <path class="cat__line" d="M50 41 q6 -3 12 -1"/>
+              <path class="cat__fill" d="M80 42 C 79 33, 81 25, 83 17 L 92 26 C 96 25, 100 25, 103 26 L 111 17 C 113 25, 114 33, 112 42 C 110 52, 102 56, 96 56 C 88 56, 81 51, 80 42 Z"/>
+              <path class="cat__ear" d="M85 22 l1.5 6 l4 -2.5 z M108 22 l-1.5 6 l-4 -2.5 z"/>
+              <g class="cat__eyes"><ellipse class="cat__eye" cx="90" cy="40" rx="2.3" ry="3"/><ellipse class="cat__eye" cx="102" cy="40" rx="2.3" ry="3"/><circle class="cat__shine" cx="90.8" cy="38.8" r=".8"/><circle class="cat__shine" cx="102.8" cy="38.8" r=".8"/></g>
+              <path class="cat__nose" d="M94.5 44.5 h3 l-1.5 1.8 z"/>
+              <path class="cat__line" d="M96 46.5 q-1.4 2.3 -3 .8 M96 46.5 q1.4 2.3 3 .8"/>
+              <path class="cat__line thin" d="M112 44 l9 -2 M112 47 l9 1"/>
+              <path class="cat__collar" d="M85 53 q11 6 22 -1"/><circle class="cat__tag" cx="96" cy="58.5" r="2"/>
+            </g>
+            <!-- sentada -->
+            <g class="pose pose--sit">
+              <g class="cat__tailwrap"><path class="tube-o" d="M44 84 C 28 84, 22 74, 28 64 C 31 60, 35 61, 34 65"/><path class="tube-i" d="M44 84 C 28 84, 22 74, 28 64 C 31 60, 35 61, 34 65"/></g>
+              <path class="cat__fill" d="M48 84 C 38 84, 38 64, 48 52 C 54 45, 70 45, 76 52 C 86 64, 86 84, 76 84 Z"/>
+              <path class="cat__line" d="M57 64 L56 84 M67 64 L68 84"/>
+              <path class="cat__line" d="M54 84 q2.5 -3 5 0 M66 84 q2.5 -3 5 0"/>
+              <path class="cat__fill" d="M46 36 C 45 27, 47 19, 49 11 L 58 20 C 62 19, 66 19, 69 20 L 77 11 C 79 19, 80 27, 78 36 C 76 46, 68 50, 62 50 C 54 50, 47 45, 46 36 Z"/>
+              <path class="cat__ear" d="M51 16 l1.5 6 l4 -2.5 z M74 16 l-1.5 6 l-4 -2.5 z"/>
+              <g class="cat__eyes"><ellipse class="cat__eye" cx="56" cy="34" rx="2.3" ry="3"/><ellipse class="cat__eye" cx="68" cy="34" rx="2.3" ry="3"/><circle class="cat__shine" cx="56.8" cy="32.8" r=".8"/><circle class="cat__shine" cx="68.8" cy="32.8" r=".8"/></g>
+              <path class="cat__nose" d="M60.5 38.5 h3 l-1.5 1.8 z"/>
+              <path class="cat__line" d="M62 40.5 q-1.4 2.3 -3 .8 M62 40.5 q1.4 2.3 3 .8"/>
+              <path class="cat__line thin" d="M78 38 l9 -2 M78 41 l9 1 M46 38 l-9 -2 M46 41 l-9 1"/>
+              <path class="cat__collar" d="M51 47 q11 6 22 -1"/><circle class="cat__tag" cx="62" cy="52.5" r="2"/>
+              <path class="cat__line thin" d="M56 57 l2 3 l2 -3 l2 3 l2 -3 l2 3"/>
+            </g>
+            <!-- dormindo -->
+            <g class="pose pose--sleep">
+              <g class="cat__breath">
+                <path class="cat__fill" d="M22 82 C 16 64, 36 54, 58 54 C 82 54, 100 64, 98 82 Z"/>
+                <path class="cat__line" d="M42 64 q8 -4 16 -2"/>
+                <path class="cat__fill" d="M74 68 C 73 61, 75 55, 77 49 L 84 56 C 88 55, 91 55, 94 56 L 101 49 C 103 55, 104 61, 102 68 C 100 76, 94 80, 88 80 C 81 80, 75 75, 74 68 Z"/>
+                <path class="cat__ear" d="M79 53 l1.3 5 l3.4 -2 z M99 53 l-1.3 5 l-3.4 -2 z"/>
+                <path class="cat__line" d="M80 67 q3 2.6 6 0 M91 67 q3 2.6 6 0"/>
+                <path class="cat__nose" d="M87 71 h3 l-1.5 1.6 z"/>
+                <path class="cat__collar" d="M77 76 q11 5 22 -1"/>
+              </g>
+              <path class="tube-o" d="M56 86 C 72 89, 88 87, 97 81"/><path class="tube-i" d="M56 86 C 72 89, 88 87, 97 81"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="work" class="work">
+      <h2 class="sr-only">Work</h2>
+      <div class="cases">
+        <a class="case wire" href="cases/portal-gestao/" data-phrase="turn data into decisions" style="--accent:var(--c3)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="../assets/img/portal/dash-novo-completo.webp" alt="" loading="lazy"><img src="../assets/img/portal/estoque.webp" alt="" loading="lazy"><img src="../assets/img/portal/carteira.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>A management portal for closing the books</h3>
+            <p>Managers closed the night hunting for numbers across screens. I redesigned the portal so the answers show up at first glance.</p>
+            <ul class="case__tags"><li>Web</li><li>Dashboards</li><li>Before and after</li></ul>
+          </div>
+        </a>
+        <a class="case wire" href="cases/design-system/" data-phrase="scale without turning into a mess" style="--accent:var(--c1)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--mix"><img src="../assets/img/ds/icones.webp" alt="" loading="lazy"><img src="../assets/img/ds/grafico-2.webp" alt="" loading="lazy"><img src="../assets/img/op/totem-ok.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>One system, three platforms</h3>
+            <p>Three products growing at once and a single designer. The way out was a system that speaks the same language on every screen.</p>
+            <ul class="case__tags"><li>Design System</li><li>Multiplatform</li></ul>
+          </div>
+        </a>
+        <a class="case wire" href="cases/auditorias-ux/" data-phrase="work for everyone" style="--accent:var(--c4)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="../assets/img/qg/card.webp" alt="" loading="lazy"><img src="../assets/img/qg/marketplace.webp" alt="" loading="lazy"><img src="../assets/img/qg/pricing.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>A financial product, explained for skeptics</h3>
+            <p>Investors arrive skeptical. I designed a site that shows before it asks, with AI helping me review accessibility.</p>
+            <ul class="case__tags"><li>Website</li><li>Accessibility</li><li>AI in the process</li></ul>
+          </div>
+        </a>
+        <a class="case wire" href="cases/portfolio/" data-phrase="people actually enjoy using" style="--accent:var(--c5)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--web"><img src="../assets/img/pf/v1-hero.webp" alt="" loading="lazy"><img src="../assets/img/pf/v3-cards.webp" alt="" loading="lazy"><img src="../assets/img/pf/v3-hero.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>This portfolio, from draft to live</h3>
+            <p>References, versions, feedback from other designers and lots of kitties: how this site was made.</p>
+            <ul class="case__tags"><li>Process</li><li>AI in the process</li><li>Code</li></ul>
+          </div>
+        </a>
+        <a class="case wire" href="cases/operacao-eventos/" data-phrase="hold up under real-world pressure" style="--accent:var(--c2)">
+          <span class="case__handles" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="case__media" aria-hidden="true"><div class="stack stack--phone"><img src="../assets/img/op/totem-cardapio.webp" alt="" loading="lazy"><img src="../assets/img/op/pos-historico.webp" alt="" loading="lazy"><img src="../assets/img/op/totem-recarga.webp" alt="" loading="lazy"><img src="../assets/img/op/pos-pagamento-multiplo.webp" alt="" loading="lazy"></div></div>
+          <div class="case__body">
+            <h3>From kiosk to POS, no lines</h3>
+            <p>Packed events, moving lines and waiters with one free hand. I built the kiosk and the POS from scratch to handle that chaos.</p>
+            <ul class="case__tags"><li>POS</li><li>Kiosk</li><li>Built from scratch</li><li class="is-lock"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>password</li></ul>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="sr-only">About</h2>
+      <div class="about__grid">
+        <div class="about__photo wire">
+          <div class="about__frame"><img src="../assets/img/juliana.webp" alt="Juliana Barcelos smiling, resting her face on her hand" width="800" height="1000" loading="lazy"></div>
+        </div>
+        <div class="about__text">
+          <p class="about__lead wire">I started in graphic design in 2018, sending files to print, and found my way to product through attention to detail. Today I design <mark style="--accent:var(--c2)">complex systems and websites</mark> with that same care. Away from Figma, I share my desk with a white cat, the inspiration for the one sleeping up top.</p>
+          <ol class="timeline wire"><li style="--accent:var(--c3)"><span class="timeline__year">now</span><strong>Apollo Growth</strong><small>UX/UI, websites and accessibility</small></li><li style="--accent:var(--c1)"><span class="timeline__year">studying</span><strong>UEMG</strong><small>Product Design</small></li><li style="--accent:var(--c2)"><span class="timeline__year">2023 – 2026</span><strong>Dex</strong><small>Only designer, 4 products from scratch</small></li><li style="--accent:var(--c4)"><span class="timeline__year">2018 – 2023</span><strong>Graphic design</strong><small>Advertising and editorial</small></li></ol>
+          <ul class="tools wire" aria-label="Tools"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f24e1e" d="M8 2h4v6H8a3 3 0 0 1 0-6z"/><path fill="#ff7262" d="M12 2h4a3 3 0 0 1 0 6h-4z"/><path fill="#a259ff" d="M8 8h4v6H8a3 3 0 0 1 0-6z"/><circle fill="#1abcfe" cx="15" cy="11" r="3"/><path fill="#0acf83" d="M8 14h4v3a3 3 0 1 1-4-3z"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="4" fill="#fa0f00"/><path d="M8.2 17l3.3-10h1l3.3 10h-2l-.8-2.6h-2.1L10.2 17z" fill="#fff"/></svg>Adobe Creative Cloud</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="#ffd02f"/><path d="M15.5 6h-2.2l1.9 3.3L11 6H8.8l2 3.6L6.6 6H4.4l3.2 6-3.2 6h2.2l4.2-7.3L8.8 18H11l4.2-7.3L13.3 18h2.2l4-12z" fill="#050038" transform="scale(.82) translate(2.6 2.6)"/></svg>Miro</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0078d4" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 18V12M9 18V6M14 18v-8M19 18V9"/></svg>Microsoft Clarity</li><li><svg viewBox="0 0 24 24" fill="#d97757" aria-hidden="true"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Claude and generative AI</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#e8743b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>HTML and CSS</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#4f9a76" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="3.5"/><rect x="3" y="14" width="7" height="7" rx="3.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Design systems</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#8fa8e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4l-3 6M12 14l3 6"/></svg>Accessibility</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Contagem, Brazil · remote</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="beyond">
+      <div class="section-head wire">
+        <span class="section-head__n">03</span>
+        <h2>Beyond product</h2>
+        <a class="section-head__link" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance ↗</a>
+      </div>
+      <div class="beyond__strip">
+        <a class="beyond__item wire" href="https://www.behance.net/gallery/258139119/CF-Academy" target="_blank" rel="noopener" style="--accent:var(--c1)">
+          <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/2c87e0258139119.Y3JvcCwxNDAwLDEwOTUsMCww.png" alt="CF Academy project cover" loading="lazy">
+          <div><span>Visual identity</span><strong>CF Academy</strong></div>
+        </a>
+        <a class="beyond__item wire" href="https://www.behance.net/gallery/258044847/SOBEM-Recanto-Feliz" target="_blank" rel="noopener" style="--accent:var(--c2)">
+          <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/5c5d3b258044847.Y3JvcCwxNzUxLDEzNzAsODIsMA.png" alt="SOBEM · Recanto Feliz project cover" loading="lazy">
+          <div><span>Visual identity</span><strong>SOBEM · Recanto Feliz</strong></div>
+        </a>
+        <a class="beyond__item wire" href="https://www.behance.net/gallery/195807609/Capa-Azul-Cetim" target="_blank" rel="noopener" style="--accent:var(--c3)">
+          <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/01c49a195807609.Y3JvcCwxMDA3LDc4OCwxOTcsMA.png" alt="Capa Azul Cetim project cover" loading="lazy">
+          <div><span>Editorial</span><strong>Capa Azul Cetim</strong></div>
+        </a>
+        <a class="beyond__item wire" href="https://www.behance.net/gallery/165051851/Campanha-Outubro-Rosa" target="_blank" rel="noopener" style="--accent:var(--c4)">
+          <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b9fec7165051851.Y3JvcCwxMzgwLDEwODAsMjcsMA.png" alt="Pink October project cover" loading="lazy">
+          <div><span>Campaign</span><strong>Pink October</strong></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copied!">copy</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/en/resume/">resume</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Ping me on WhatsApp and I’ll get back to you quickly, usually the same day.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <!-- Jogo escondido -->
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

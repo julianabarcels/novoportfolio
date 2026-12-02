@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuantGenie: a financial product site, with AI in the process · Juliana Barcelos</title>
+  <meta name="description" content="Case study: the QuantGenie website at Apollo Growth, with AI-assisted accessibility (WCAG) review done in Figma.">
+  <link rel="alternate" hreflang="pt-BR" href="/cases/auditorias-ux/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="../../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c4)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Secret: alignment game">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/en/">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Main"><a href="/en/#work" style="--accent:var(--c2)">work</a><a href="/en/#about" style="--accent:var(--c3)">about</a><a href="/en/resume/" style="--accent:var(--c1)">resume</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brazil · remote</span>
+    <div class="lang" role="group" aria-label="Language">
+      <a class="lang__opt" href="/cases/auditorias-ux/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt is-active" aria-current="true" href="/en/cases/auditorias-ux/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">get in touch</a>
+  </header>
+
+  <main class="cs">
+    <header class="cs__hero">
+      <h1 class="cs__title wire">A financial product, <strong>explained for skeptics</strong></h1>
+      <dl class="cs__facts wire"><div><dt>My role</dt><dd>UX/UI Designer: structure, UI and accessibility review</dd></div><div><dt>Timeline</dt><dd>2026 – present</dd></div><div><dt>Deliverables</dt><dd>Homepage, landing pages, guide pages · desktop and mobile</dd></div><div><dt>Tools</dt><dd>Figma + Claude · WCAG 2.2</dd></div></dl>
+    </header>
+
+    <figure class="cs__cover cs__cover--web wire"><img src="../../../assets/img/qg/marketplace.webp" alt="The “Two sides. One marketplace.” section of the QuantGenie site: a light card for strategy builders and a dark card for subscribers" width="1280" height="1093"></figure>
+
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">In short</h2>
+      <ul>
+        <li><strong>The problem:</strong> explaining an automated trading product to two different audiences who have seen plenty of empty promises.</li>
+        <li><strong>What I did:</strong> the homepage, landing pages for strategy builders and buyers, and guide pages, with WCAG review done in Figma.</li>
+        <li><strong>What changes:</strong> accessibility gets solved before development, not after, when fixing costs more.</li>
+      </ul>
+    </section>
+
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Context</h2></div>
+      <div class="cs__body wire"><p>QuantGenie has two sides: the <em>Builder</em>, who describes a strategy in plain language, tests it and publishes it, and the <em>Buyer</em>, who subscribes to a ready-made strategy and runs it in their own brokerage. Both arrive wary of scams, so every section has to prove before it asks.</p><p>Because it’s a market with its own rules and language, every screen also got extra care for clarity: numbers explained, nothing hidden and the same vocabulary from start to finish.</p></div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="decisoes">The choices that made a difference</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Two audiences, two tones</h3><p>Builders and buyers ask different questions. Each side got a card with its own tone, light for the Builder and dark for the Buyer, and that association carries into each landing page. Visitors recognize themselves before they read.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/marketplace.webp" alt="Builder (light) and Buyer (dark) cards side by side" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Showing what you subscribe to, piece by piece</h3><p>Instead of a paragraph about transparency, a strategy card appears annotated: market, who built it, performance on the same terms and price. Four numbers, four answers.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/card.webp" alt="Strategy card with four numbered callouts explaining each part" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text"><h3>Pricing without fine print</h3><p>Three plans in the same format, the most popular highlighted and the free trial flagged on each plan that has it. The yearly price sits right under the monthly one.</p></div>
+          <div class="cs__shots cs__shots--web"><img src="../../../assets/img/qg/pricing.webp" alt="Pricing table with Lite, Pro (highlighted) and Quant plans" loading="lazy"></div>
+        </article>
+        <article class="cs__decision wire">
+          <div class="cs__decision-text"><h3>Mobile designed, not shrunk</h3><p>On phones, the two sides become stacked blocks with the same contrast and thumb-sized buttons. Every page has its own 390 px version.</p></div>
+          <div class="cs__shots cs__shots--tall"><img src="../../../assets/img/qg/mobile-marketplace.webp" alt="Mobile version of the Builder and Buyer section with stacked cards" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="ia">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="ia">How I use AI</h2></div>
+      <div class="cs__body wire"><p class="cs__quote">AI comes in as a second reviewer, fast and tireless. The final call is still mine.</p></div>
+      <ol class="ai-flow wire"><li><span class="cs__flow-step">1 · I design</span><p>Structure, hierarchy and UI in Figma.</p></li><li><span class="cs__flow-step">2 · Claude reviews</span><p>It reads the file and flags what could fail WCAG: contrast, text and touch target size, heading order, labels.</p></li><li><span class="cs__flow-step">3 · I validate</span><p>I check each flag, discard false positives and decide how to fix it without losing the brand.</p></li><li><span class="cs__flow-step">4 · it ships right</span><p>Fixes happen in Figma, before handoff. Development receives screens already reviewed.</p></li></ol>
+      <div class="cs__body cs__body--after wire"><p>I also use Claude to speed up building: section variations and layout adaptations come together faster, while I keep direction and finish. The limit is clear: AI reads the file, not the person. Whether the page convinces, whether the tone is right and whether the content makes sense to a skeptic is still my judgment.</p></div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="aprendi">
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="aprendi">What I learned</h2></div>
+      <div class="cs__body wire"><ul class="cs__list"><li><strong>Early accessibility is cheaper.</strong> Fixing contrast in Figma takes minutes; after code, it becomes a sprint task.</li><li><strong>AI is great at checklists, not context.</strong> It catches what I’d miss when tired; I catch what it doesn’t understand.</li><li><strong>Trust is designed.</strong> In a financial product, showing before asking beats any catchy line.</li></ul></div>
+    </section>
+
+    <a class="cs__next wire" href="../portfolio/" style="--accent:var(--c5)">
+      <span class="cs__label">Want to see another one?</span>
+      <strong>This portfolio, from draft to live <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="contact__big wire">Let’s <span class="u" style="--accent:var(--c2)">talk?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copied!">copy</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Hi%20Juliana%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/en/resume/">resume</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Ping me on WhatsApp and I’ll get back to you quickly, usually the same day.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Snap to the 8pt grid</h2>
+      <button class="game__close" type="button" aria-label="Close">×</button>
+    </div>
+    <p class="game__hint">Drag the square onto the dotted outline. Real designers hit the pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Piece: use the arrow keys to move"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">again</button>
+  </dialog>
+
+  <script src="../../../js/main.js" defer></script>
+</body>
+</html>

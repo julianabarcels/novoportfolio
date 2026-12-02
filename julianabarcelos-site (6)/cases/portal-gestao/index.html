@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal de gestão para quem fecha o caixa · Juliana Barcelos</title>
+  <meta name="description" content="Case: o redesenho do portal de gestão da Dex, com dashboards, relatórios, estoque e carteira.">
+  <link rel="alternate" hreflang="en" href="/en/cases/portal-gestao/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/case.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body style="--accent:var(--c3)">
+  <div class="ruler ruler--x" aria-hidden="true"><span class="ruler__mark"></span><span class="ruler__label"></span></div>
+  <div class="ruler ruler--y" aria-hidden="true"><span class="ruler__mark"></span></div>
+  <button class="ruler__corner" type="button" aria-label="Segredo: jogo de alinhamento">⌗</button>
+
+  <div class="guides" aria-hidden="true">
+    <span class="guide guide--v" style="--x:8%;--c:var(--c1)"></span>
+    <span class="guide guide--v" style="--x:50%;--c:var(--c2)"></span>
+    <span class="guide guide--v" style="--x:92%;--c:var(--c3)"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand" href="/">
+      <span class="nav__name">juliana barcelos</span>
+      <span class="nav__role">ux/ui &amp; product designer</span>
+    </a>
+    <nav class="nav__menu" aria-label="Principal"><a href="/#trabalhos" style="--accent:var(--c2)">trabalhos</a><a href="/#sobre" style="--accent:var(--c3)">sobre</a><a href="/curriculo/" style="--accent:var(--c1)">currículo</a></nav>
+    <span class="nav__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Brasil · remoto</span>
+    <div class="lang" role="group" aria-label="Idioma">
+      <a class="lang__opt is-active" aria-current="true" href="/cases/portal-gestao/" hreflang="pt-BR">PT</a>
+      <a class="lang__opt" href="/en/cases/portal-gestao/" hreflang="en">EN</a>
+    </div>
+    <a class="nav__cta" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener">fale comigo</a>
+  </header>
+
+  <main class="cs">
+
+    <header class="cs__hero">
+      <h1 class="cs__title wire">Portal de gestão <strong>para quem fecha o caixa</strong></h1>
+      <dl class="cs__facts wire">
+        <div><dt>Meu papel</dt><dd>Única designer: arquitetura, fluxos, interface e design system</dd></div>
+        <div><dt>Período</dt><dd>2023 – 2026</dd></div>
+        <div><dt>Plataformas</dt><dd>Web desktop e mobile</dd></div>
+      </dl>
+    </header>
+
+    <figure class="cs__cover cs__cover--reel wire"><button class="anim-pause anim-pause--reel" type="button" id="reel-pause" aria-pressed="false" data-on="Pausar animação" data-off="Retomar animação"><span aria-hidden="true">❚❚</span><span class="anim-pause__txt">Pausar animação</span></button><div class="reel"><img src="../../assets/img/portal/dash-novo-completo.webp" alt="Dashboard redesenhado do portal"><img src="../../assets/img/portal-eventos.webp" alt="Tela de eventos com indicadores"><img src="../../assets/img/portal/estoque.webp" alt="Dashboard de estoque por nível de urgência"><img src="../../assets/img/portal/carteira.webp" alt="Carteira com extrato agrupado por dia"></div></figure>
+
+    <section class="cs__tldr wire" aria-labelledby="tldr">
+      <h2 id="tldr" class="cs__label">Resumindo</h2>
+      <ul>
+        <li><strong>O problema:</strong> o portal tinha os dados, mas não respondia rápido o que o gestor queria saber: quanto vendeu, como pagaram e o que fazer agora.</li>
+        <li><strong>O que eu fiz:</strong> reorganizei o dashboard por perguntas, liguei cada bloco ao relatório completo e padronizei relatórios, estoque e carteira numa mesma estrutura.</li>
+        <li><strong>O que mudou:</strong> o dashboard passou a apontar para onde olhar, e relatórios, estoque e carteira ganharam a mesma estrutura.</li>
+      </ul>
+    </section>
+
+    <section class="cs__section" aria-labelledby="contexto">
+      <div class="cs__side"><span class="cs__num">01</span><h2 id="contexto">Contexto</h2></div>
+      <div class="cs__body wire">
+        <p>Tudo o que acontece no totem e na maquininha vai parar no portal: vendas, recargas, comandas, estoque e o dinheiro que entra e sai. Quem usa é o dono do bar, o gerente do evento e o financeiro, pessoas que entendem muito do negócio e pouco de gráfico.</p>
+        <p>O momento de uso mais importante é o fim da noite, ou a manhã seguinte: fechar o caixa, conferir quem vendeu quanto e decidir o que repor. Nessa hora, ninguém quer procurar informação.</p>
+      <p>Esse momento definiu o tom do projeto: quem fecha o caixa já trabalhou a noite inteira, tem pouca paciência para procurar e precisa de respostas, não de dados soltos.</p></div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="desafio">
+      <div class="cs__side"><span class="cs__num">02</span><h2 id="desafio">O desafio</h2></div>
+      <div class="cs__body wire">
+        <p class="cs__quote">Como transformar milhares de transações em respostas que um gestor entende de primeira, no fim de uma noite de evento?</p>
+        <ul class="cs__list">
+          <li><strong>Muitos dados, pouca hierarquia.</strong> Na versão anterior, todos os números tinham o mesmo peso e cores muito fortes disputavam a atenção.</li>
+          <li><strong>Dashboard sem saída.</strong> O gestor via um número e não sabia onde aprofundar.</li>
+          <li><strong>Módulos que cresceram separados.</strong> Relatórios, estoque e financeiro tinham estruturas diferentes, então cada tela precisava ser aprendida do zero.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="antes">
+      <div class="cs__side"><span class="cs__num">03</span><h2 id="antes">Antes e depois</h2></div>
+      <div class="cs__body wire">
+        <p>Antes de redesenhar, mapeei o que travava a leitura. Cada ponto abaixo virou uma decisão: o faturamento virou um bloco só, já dividido por forma de pagamento; a cor passou a indicar só status; e o menu foi para uma barra lateral sempre visível.</p>
+      </div>
+      <p class="ba-label">O que não funcionava na versão anterior</p>
+      <div class="ba-notes wire"><figure><img src="../../assets/img/portal/dash-antes.webp" alt="" width="1200" height="864" loading="lazy"><span class="pin" style="--x:6%;--y:11%">1</span><span class="pin" style="--x:31%;--y:58%">2</span><span class="pin" style="--x:80%;--y:55%">3</span><span class="pin" style="--x:91%;--y:75%">4</span><span class="pin" style="--x:50%;--y:92%">5</span></figure><ol><li><span><strong>Navegação escondida.</strong> Cada módulo exigia abrir o menu hambúrguer, e o gestor não via onde estava.</span></li><li><span><strong>Tudo com o mesmo peso.</strong> Faturamento, ticket e consumo competiam com cores fortes, sem dizer qual número importa primeiro.</span></li><li><span><strong>Gráfico sem legenda.</strong> As cores da rosca não diziam o que representavam.</span></li><li><span><strong>Informação escondida num carrossel.</strong> Parte dos indicadores ficava num segundo slide que pouca gente abria.</span></li><li><span><strong>Formas de pagamento longe do total.</strong> Para entender como pagaram, era preciso descer até outro bloco e somar.</span></li></ol></div>
+      <p class="ba-label">Arraste para comparar com o redesenho</p>
+      <div class="ba wire" style="--pos:50%">
+        <img class="ba__img" src="../../assets/img/portal/dash-depois.webp" alt="Depois: dashboard redesenhado, com faturamento por forma de pagamento num único bloco" width="1200" height="864" loading="lazy">
+        <div class="ba__before"><img class="ba__img" src="../../assets/img/portal/dash-antes.webp" alt="Antes: dashboard anterior, com muitos blocos coloridos de mesmo peso" width="1200" height="864" loading="lazy"></div>
+        <span class="ba__tag ba__tag--l">antes</span><span class="ba__tag ba__tag--r">depois</span>
+        <span class="ba__handle" aria-hidden="true"></span>
+        <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do dashboard">
+      </div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="decisoes">
+      <div class="cs__side"><span class="cs__num">04</span><h2 id="decisoes">As escolhas que fizeram diferença</h2></div>
+      <div class="cs__body">
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text">
+            <h3>Todo número tem uma porta de saída</h3>
+            <p>Cada bloco do dashboard termina num botão que leva ao relatório completo daquele assunto: contas, queima de fichas, taxa de serviço, CRM, vendas por produto, eventos. O dashboard responde "como foi" e o relatório responde "por quê".</p>
+          </div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/portal/dash-novo-completo.webp" alt="Dashboard completo com blocos de faturamento, contas, fichas, picos de vendas, operadores e produtos, cada um com botão para o relatório" width="925" height="2400" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text">
+            <h3>Um molde para todos os relatórios</h3>
+            <p>Os relatórios seguem a mesma ordem: período, gráfico principal, três indicadores e uma tabela com total e exportação. Quem aprende um relatório já sabe usar todos.</p>
+          </div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/portal/operadores.webp" alt="Relatório de faturamento por operador: período, gráfico de barras, indicadores e tabela" width="1243" height="1380" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text">
+            <h3>Estoque em níveis de urgência</h3>
+            <p>O estoque mostra primeiro o que precisa de ação: geral, baixo, crítico e negativo, com a cor ficando mais forte conforme a urgência. Margem, custo e a relação entre venda e estoque vêm logo depois, para decidir o que repor.</p>
+          </div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/portal/estoque.webp" alt="Dashboard de estoque com margem de lucro, produtos com maior saída e níveis geral, baixo, crítico e negativo" width="1225" height="1520" loading="lazy"></div>
+        </article>
+        <article class="cs__decision cs__decision--web wire">
+          <div class="cs__decision-text">
+            <h3>Dinheiro com privacidade e por dia</h3>
+            <p>Na Carteira, o saldo começa escondido e só aparece quando a pessoa pede, pensando em quem abre o portal com gente por perto. O extrato é agrupado por dia, com entradas e saídas em cores opostas e o saldo diário sempre visível.</p>
+          </div>
+          <div class="cs__shots cs__shots--web"><img src="../../assets/img/portal/carteira.webp" alt="Carteira Dex com saldo oculto e extrato agrupado por dia" width="1256" height="1210" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cs__section cs__section--wide" aria-labelledby="eventos">
+      <div class="cs__side"><span class="cs__num">05</span><h2 id="eventos">Um evento de relance</h2></div>
+      <div class="cs__body wire">
+        <p>Na tela de eventos, cada evento vira um cartão com uma faixa lateral de status (aberto ou encerrado) e os indicadores mais pedidos lado a lado. No topo, os totais do mês. Dá para comparar noites sem abrir nenhuma delas.</p>
+      </div>
+      <figure class="cs__wide wire"><img src="../../assets/img/portal-eventos.webp" alt="Tela de eventos com indicadores do mês e cartões de eventos abertos e encerrados" width="1189" height="1400" loading="lazy"></figure>
+    </section>
+
+    <section class="cs__section" aria-labelledby="resultado">
+      <div class="cs__side"><span class="cs__num">06</span><h2 id="resultado">Resultado</h2></div>
+      <div class="cs__body wire">
+        <div class="cs__stats"><div><strong>1</strong><span>bloco para ver faturamento e formas de pagamento, antes eram 2 e um carrossel</span></div><div><strong>~5 min</strong><span>a menos para fechar cada noite</span><small>estimativa</small></div><div><strong>4</strong><span>níveis de alerta de estoque</span></div></div><p class="cs__estimate">Como cheguei nos ~5 minutos: ao fechar a noite, o gestor confere faturamento, formas de pagamento, contas abertas e estoque. Antes, cada conferência pedia abrir uma tela e procurar o número; agora as quatro respostas estão no dashboard, com atalho para o detalhe.</p><p class="cs__estimate">Números marcados como estimativa vêm da minha observação do produto e da operação, não de uma medição formal.</p>
+      </div>
+    </section>
+
+    <section class="cs__section" aria-labelledby="aprendi">
+      <div class="cs__side"><span class="cs__num">07</span><h2 id="aprendi">O que aprendi</h2></div>
+      <div class="cs__body wire">
+        <ul class="cs__list">
+          <li><strong>Dashboard é índice, não relatório.</strong> Ele precisa apontar para onde olhar, não mostrar tudo de uma vez.</li>
+          <li><strong>Padrão poupa aprendizado.</strong> Repetir a mesma estrutura em módulos diferentes vale mais do que otimizar cada tela isolada.</li>
+          <li><strong>Cor é informação.</strong> Quando tudo é colorido, nada se destaca. Reservar cor para status e urgência deixou os alertas impossíveis de ignorar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <a class="cs__next wire" href="../design-system/" style="--accent:var(--c1)">
+      <span class="cs__label">Quer ver mais um?</span>
+      <strong>Um sistema, três plataformas <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer id="contato" class="contact">
+    <p class="contact__big wire">Bora <span class="u" style="--accent:var(--c2)">conversar?</span></p>
+    <div class="contact__row wire">
+      <span class="copy"><span>contato@julianabarcelos.com.br</span><button type="button" data-copy="contato@julianabarcelos.com.br" data-done="copiado!">copiar</button></span>
+      <a class="pill pill--dark" href="https://wa.me/5531993375570?text=Oi%2C%20Juliana%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+      <a class="pill" href="https://www.linkedin.com/in/julianabarcels/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="/curriculo/">currículo</a>
+      <a class="pill" href="https://www.behance.net/julianabarcels" target="_blank" rel="noopener">Behance</a>
+    </div>
+    <p class="contact__note">Me chama no WhatsApp que eu respondo rapidinho, normalmente no mesmo dia.</p>
+    <p class="contact__foot">© 2026 Juliana Barcelos</p>
+  </footer>
+
+  <dialog class="game" aria-labelledby="game-title">
+    <div class="game__head">
+      <h2 id="game-title">Alinha no grid de 8</h2>
+      <button class="game__close" type="button" aria-label="Fechar">×</button>
+    </div>
+    <p class="game__hint">Arraste o quadrado até o contorno pontilhado. Designer de verdade acerta no pixel.</p>
+    <div class="game__board">
+      <div class="game__target"></div>
+      <div class="game__piece" tabindex="0" aria-label="Peça: use as setas para mover"></div>
+    </div>
+    <p class="game__score" aria-live="polite"></p>
+    <button class="btn game__again" type="button">de novo</button>
+  </dialog>
+
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>
