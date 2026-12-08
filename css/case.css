@@ -196,6 +196,7 @@ mark.todo{background:#fff1b8;color:var(--ink);padding:1px 4px;border-radius:4px;
 /* Currículo */
 .cv{max-width:1000px;margin:0 auto;padding-bottom:40px}
 .cv__head{padding:64px 0 24px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.pill--sm{height:40px;padding:0 16px;font-size:14px;gap:6px}.pill--sm svg{width:16px;height:16px}.pill--sm:hover{background:var(--ink);color:#fff}
 .cv__head h1{font:400 clamp(36px,5vw,64px)/1.04 var(--display);letter-spacing:-.03em}
 .cv__head h1 strong{font-weight:700;background:linear-gradient(var(--c1),var(--c1)) 0 92%/100% .2em no-repeat}
 .cv__summary{font-size:19px;line-height:1.65;color:var(--ink-2);max-width:68ch;margin-bottom:24px}
